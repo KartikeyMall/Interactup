@@ -1,0 +1,6 @@
+{
+  "name": "InteractUp — Professional Community & Leadership Ecosystem",
+  "description": "A structured, 100% free professional community and leadership ecosystem for ambitious student builders featuring a 30s Speaker Booth, Streak Certificates, Circle Matchmaking, and Governance Portal.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

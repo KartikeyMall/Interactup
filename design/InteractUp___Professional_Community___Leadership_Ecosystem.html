@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-container-lowest":"#070a12","on-primary":"#081726","surface-container-high":"#1a2436","primary-fixed-dim":"#7dd3fc","on-error":"#1a0000","on-tertiary-container":"#cbd5e1","secondary":"#93c5fd","inverse-surface":"#e2e8f0","on-tertiary-fixed":"#0f172a","surface-container":"#131c2d","on-primary-fixed":"#081726","on-background":"#e2e8f0","surface-variant":"#1e293b","primary":"#f8fafc","on-error-container":"#fca5a5","primary-fixed":"#bae6fd","inverse-primary":"#0284c7","on-secondary-fixed":"#0c1e33","primary-container":"#38bdf8","tertiary-fixed-dim":"#6ee7b7","error-container":"#451a1a","on-primary-fixed-variant":"#0369a1","inverse-on-surface":"#0f172a","surface-dim":"#090d16","surface":"#0b0f19","outline":"#475569","surface-tint":"#38bdf8","surface-bright":"#1e293b","outline-variant":"#1e293b","secondary-container":"#1e3a5f","tertiary-fixed":"#a7f3d0","on-secondary-fixed-variant":"#1d4ed8","tertiary":"#e2e8f0","secondary-fixed-dim":"#93c5fd","on-surface-variant":"#94a3b8","tertiary-container":"#134e4a","on-tertiary":"#022c22","error":"#f87171","on-secondary":"#081726","background":"#070a12","on-surface":"#e2e8f0","on-primary-container":"#081726","secondary-fixed":"#bfdbfe","on-secondary-container":"#dbeafe","on-tertiary-fixed-variant":"#047857","surface-container-highest":"#223046","surface-container-low":"#0d1422"},borderRadius:{DEFAULT:"0.375rem",lg:"0.625rem",xl:"0.875rem",full:"9999px"},spacing:{"margin-mobile":"1rem","space-md":"1rem","space-sm":"0.5rem","gutter-mobile":"1rem",gutter:"1.5rem","space-xs":"0.25rem",margin:"2rem","space-xl":"2.5rem","space-lg":"1.5rem"},fontFamily:{"headline-lg":["Inter", "system-ui"],"body-lg":["Inter", "system-ui"],"headline-lg-mobile":["Inter", "system-ui"],"label-md":["Inter", "system-ui"],"body-sm":["Inter", "system-ui"],"headline-md":["Inter", "system-ui"],"display-hero":["Inter", "system-ui"],"headline-sm":["Inter", "system-ui"],"title-md":["Inter", "system-ui"],"label-sm":["Inter", "system-ui"],"display-hero-mobile":["Inter", "system-ui"],"body-md":["Inter", "system-ui"]},fontSize:{"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-lg":["16px",{lineHeight:"26px",fontWeight:"400"}],"headline-lg-mobile":["26px",{lineHeight:"34px",letterSpacing:"-0.01em",fontWeight:"700"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.03em",fontWeight:"600"}],"body-sm":["13px",{lineHeight:"20px",fontWeight:"400"}],"headline-md":["22px",{lineHeight:"30px",letterSpacing:"-0.01em",fontWeight:"600"}],"display-hero":["48px",{lineHeight:"56px",letterSpacing:"-0.03em",fontWeight:"700"}],"headline-sm":["18px",{lineHeight:"26px",letterSpacing:"-0.005em",fontWeight:"600"}],"title-md":["15px",{lineHeight:"22px",fontWeight:"600"}],"label-sm":["11px",{lineHeight:"15px",letterSpacing:"0.05em",fontWeight:"600"}],"display-hero-mobile":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-md":["14px",{lineHeight:"22px",fontWeight:"400"}]}}}}</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-sky-500/20 selection:text-sky-200 min-h-screen flex flex-col"><header class="fixed top-0 left-0 right-0 z-50 bg-[#090d16]/90 backdrop-blur-md border-b border-slate-800/80"><div class="h-16 w-full px-margin flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-lg"><a class="flex items-center gap-2.5 group" data-path="explore-community" href="#"><div class="w-9 h-9 rounded-lg bg-slate-800/80 border border-slate-700/80 flex items-center justify-center text-sky-400 group-hover:border-sky-500/50 group-hover:text-sky-300 transition-all"><span class="material-symbols-outlined text-[20px]">hub</span></div><div class="flex flex-col"><span class="text-sm font-semibold tracking-wide text-slate-100 group-hover:text-white transition-colors">INTERACTUP</span><span class="text-[10px] uppercase tracking-wider text-slate-400 -mt-0.5">Student Tech Ecosystem</span></div></a><div class="hidden xl:flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-slate-800/60 border border-slate-700/50"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span><span class="text-[11px] text-slate-300 font-medium tracking-wide">14+ Active Initiatives</span></div></div><nav class="hidden lg:flex items-center gap-1 text-sm font-medium"><div class="relative group"><button class="px-3 py-1.5 text-slate-300 hover:text-white hover:bg-slate-800/60 rounded-md transition-colors inline-flex items-center gap-1" type="button">Explore Community<span class="material-symbols-outlined text-[15px] text-slate-400 group-hover:rotate-180 transition-transform">expand_more</span></button><div class="absolute top-full left-0 pt-1.5 hidden group-hover:block group-focus-within:block w-64"><div class="p-1 rounded-lg bg-[#0e1626] border border-slate-800 shadow-xl flex flex-col gap-0.5"><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="about-us" href="#">About Us<span class="text-[10px] text-slate-500">01</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="pillars" href="#">Pillars<span class="text-[10px] text-slate-500">02</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="core-committee" href="#">Core Committee<span class="text-[10px] text-slate-500">03</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="event-gallery" href="#">Event Gallery<span class="text-[10px] text-slate-500">04</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="impact-and-brand" href="#">Impact &amp; Brand<span class="text-[10px] text-slate-500">05</span></a></div></div></div><div class="relative group"><button class="px-3 py-1.5 text-slate-300 hover:text-white hover:bg-slate-800/60 rounded-md transition-colors inline-flex items-center gap-1" type="button">Upskill &amp; Tools<span class="material-symbols-outlined text-[15px] text-slate-400 group-hover:rotate-180 transition-transform">expand_more</span></button><div class="absolute top-full left-0 pt-1.5 hidden group-hover:block group-focus-within:block w-72"><div class="p-1 rounded-lg bg-[#0e1626] border border-slate-800 shadow-xl flex flex-col gap-0.5"><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="speaker-booth" href="#">30s Speaker Booth<span class="text-[10px] text-sky-400 font-medium">Mic Ready</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="streak-arena" href="#">Streak Arena<span class="text-[10px] text-emerald-400 font-medium">Live</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="linkedin-portfolio-builder" href="#">LinkedIn Portfolio Builder<span class="text-[10px] text-slate-500">AI Sync</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="mind-nutrients" href="#">Mind Nutrients<span class="text-[10px] text-slate-500">Curated</span></a></div></div></div><div class="relative group"><button class="px-3 py-1.5 text-slate-300 hover:text-white hover:bg-slate-800/60 rounded-md transition-colors inline-flex items-center gap-1" type="button">Programs &amp; Chapters<span class="material-symbols-outlined text-[15px] text-slate-400 group-hover:rotate-180 transition-transform">expand_more</span></button><div class="absolute top-full left-0 pt-1.5 hidden group-hover:block group-focus-within:block w-64"><div class="p-1 rounded-lg bg-[#0e1626] border border-slate-800 shadow-xl flex flex-col gap-0.5"><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="university-immersion" href="#">University Immersion<span class="text-[10px] text-slate-500">Campus</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="startup-launchpad" href="#">Startup Launchpad<span class="text-[10px] text-sky-400 font-medium">Cohort 4</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="announcements" href="#">Announcements<span class="text-[10px] text-slate-500">Updates</span></a></div></div></div><div class="relative group"><button class="px-3 py-1.5 text-slate-300 hover:text-white hover:bg-slate-800/60 rounded-md transition-colors inline-flex items-center gap-1" type="button">Governance &amp; Portal<span class="material-symbols-outlined text-[15px] text-slate-400 group-hover:rotate-180 transition-transform">expand_more</span></button><div class="absolute top-full left-0 pt-1.5 hidden group-hover:block group-focus-within:block w-64"><div class="p-1 rounded-lg bg-[#0e1626] border border-slate-800 shadow-xl flex flex-col gap-0.5"><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="demerit-policy-and-matrix" href="#">Demerit Policy &amp; Matrix<span class="text-[10px] text-rose-400 font-medium">Code</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="career-vault" href="#">Career Vault<span class="text-[10px] text-slate-500">Jobs</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="admin-console" href="#">Admin Console<span class="text-[10px] text-slate-500">Access</span></a><a class="px-3 py-2 rounded-md text-slate-300 hover:text-white hover:bg-slate-800 transition-colors text-xs flex items-center justify-between" data-path="team-leaderboard" href="#">Team Leaderboard<span class="text-[10px] text-sky-400 font-medium">Ranked</span></a></div></div></div></nav><div class="flex items-center gap-3"><a class="hidden sm:inline-flex text-xs font-medium text-slate-300 hover:text-white px-2.5 py-1.5 transition-colors" data-path="team-login" href="#">Team Login</a><a class="px-3.5 py-1.5 rounded-md bg-slate-100 hover:bg-white text-slate-900 font-medium text-xs tracking-tight transition-all flex items-center gap-1.5" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener noreferrer" target="_blank"><span>Join Official WhatsApp</span></a><div class="w-7 h-7 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-slate-300"><span class="material-symbols-outlined text-[16px]">person</span></div></div></div></header><main class="w-full pt-16 bg-background flex-1"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-[#090d16] border-b border-slate-800/80 py-16 lg:py-20">
+<!-- Subtle atmospheric depth -->
+<div class="pointer-events-none absolute -top-40 -left-20 h-96 w-96 rounded-full bg-sky-950/20 blur-3xl"></div>
+<div class="pointer-events-none absolute top-1/2 -right-32 h-[480px] w-[480px] rounded-full bg-slate-900/40 blur-3xl"></div>
+<div class="mx-auto w-full max-w-[1440px] px-margin relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
+<!-- Left Column: Copy & Actions -->
+<div class="lg:col-span-7 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-2 self-start rounded-full bg-slate-800/80 border border-slate-700/80 px-3 py-1">
+<span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+<span class="text-[11px] font-semibold tracking-wider text-slate-300 uppercase">14+ ACTIVE INITIATIVES</span>
+</div>
+<h1 class="text-3xl sm:text-4xl lg:text-[44px] font-bold text-white tracking-tight leading-[1.15]">
+            YOU DON'T HAVE TO BE GREAT TO START, BUT YOU HAVE TO START TO BE GREAT.
+          </h1>
+<p class="text-slate-400 text-sm sm:text-base leading-relaxed max-w-2xl font-normal">
+            InteractUp is a structured, professional ecosystem designed for ambitious minds. Conquer stage fear, master public speaking, join wellness support circles, and build lifelong friendships in a 100% free and supportive community.
+          </p>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-3 pt-2">
+<a class="inline-flex items-center justify-center gap-2 rounded-md bg-sky-500 hover:bg-sky-400 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-950 shadow-sm transition-all" href="#wizard-section">
+<span class="material-symbols-outlined text-[18px]">explore</span>
+<span>Find Your Circle</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-4 py-2.5 text-xs sm:text-sm font-medium text-slate-100 transition-all" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[18px] text-emerald-400">chat</span>
+<span>Join Official WhatsApp</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 rounded-md bg-transparent hover:bg-slate-800/60 border border-slate-800 px-3.5 py-2.5 text-xs sm:text-sm font-medium text-slate-300 hover:text-white transition-all" href="#booth-section">
+<span class="material-symbols-outlined text-[18px] text-sky-400">mic</span>
+<span>Try 30s Speech Booth</span>
+</a>
+</div>
+<!-- Social Proof -->
+<div class="mt-2 flex flex-wrap items-center gap-3 rounded-lg bg-slate-900/60 border border-slate-800/80 px-4 py-3">
+<div class="flex items-center gap-2">
+<span class="flex h-2 w-2 relative">
+<span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-400"></span>
+</span>
+<span class="text-xs sm:text-sm font-semibold text-slate-200">5000+ Members Active Online</span>
+</div>
+<span class="hidden sm:inline text-slate-600">•</span>
+<span class="text-xs text-slate-400 font-medium">Active Competitions</span>
+<span class="hidden sm:inline text-slate-600">•</span>
+<span class="text-xs text-slate-400">Connect with genuine, supportive student builders.</span>
+</div>
+</div>
+<!-- Right Column: Speech Diagnostic Widget -->
+<div class="lg:col-span-5 flex flex-col">
+<div class="relative rounded-xl bg-slate-900/90 border border-slate-800 p-5 shadow-lg">
+<!-- Header bar of widget -->
+<div class="flex items-center justify-between pb-3 border-b border-slate-800/80">
+<div class="flex items-center gap-2">
+<div class="h-2 w-2 rounded-full bg-sky-400"></div>
+<span class="text-[11px] font-semibold uppercase tracking-wider text-slate-300">Live Speech Diagnostic Widget</span>
+</div>
+<span class="rounded bg-slate-800 border border-slate-700 px-2 py-0.5 text-[10px] font-medium text-slate-300">AI Speech Engine</span>
+</div>
+<!-- Impromptu Topic Pill -->
+<div class="mt-3 rounded-lg bg-slate-950/60 border border-slate-800/70 p-3 flex items-center gap-2">
+<span class="material-symbols-outlined text-sky-400 text-[18px]">bolt</span>
+<span class="text-xs text-slate-300 truncate">Topic: <strong class="text-slate-100 font-medium" id="hero-topic-display">Why failure in college is the highest ROI asset</strong></span>
+</div>
+<!-- Waveform Simulation -->
+<div class="my-4 flex h-20 items-end justify-center gap-1.5 rounded-lg bg-slate-950/80 border border-slate-800/50 p-3">
+<span class="w-1.5 bg-slate-700 rounded-full h-8"></span>
+<span class="w-1.5 bg-sky-600 rounded-full h-14"></span>
+<span class="w-1.5 bg-slate-600 rounded-full h-6"></span>
+<span class="w-1.5 bg-sky-500 rounded-full h-18"></span>
+<span class="w-1.5 bg-slate-600 rounded-full h-12"></span>
+<span class="w-1.5 bg-sky-600 rounded-full h-16"></span>
+<span class="w-1.5 bg-slate-600 rounded-full h-9"></span>
+<span class="w-1.5 bg-sky-500 rounded-full h-15"></span>
+<span class="w-1.5 bg-slate-700 rounded-full h-10"></span>
+<span class="w-1.5 bg-sky-600 rounded-full h-14"></span>
+<span class="w-1.5 bg-slate-600 rounded-full h-7"></span>
+<span class="w-1.5 bg-sky-500 rounded-full h-13"></span>
+<span class="w-1.5 bg-slate-700 rounded-full h-6"></span>
+</div>
+<!-- Diagnostic Circle + Metrics Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center">
+<!-- Radial Meter -->
+<div class="sm:col-span-5 flex flex-col items-center justify-center p-2 rounded-lg bg-slate-950/60 border border-slate-800/60">
+<div class="relative flex items-center justify-center">
+<svg class="h-20 w-20 -rotate-90" viewbox="0 0 100 100">
+<circle class="text-slate-800 fill-none" cx="50" cy="50" r="38" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-sky-500 fill-none" cx="50" cy="50" r="38" stroke="currentColor" stroke-dasharray="238.7" stroke-dashoffset="60" stroke-linecap="round" stroke-width="6"></circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="text-base font-semibold text-slate-100">22s</span>
+<span class="text-[10px] text-slate-400 uppercase tracking-wider">Remaining</span>
+</div>
+</div>
+</div>
+<!-- Metric Readouts -->
+<div class="sm:col-span-7 grid grid-cols-3 gap-2">
+<div class="rounded-lg bg-slate-950/60 border border-slate-800/60 p-2 text-center flex flex-col justify-center">
+<span class="text-[10px] text-slate-400 uppercase font-medium">Pace</span>
+<span class="text-base font-semibold text-slate-100">138</span>
+<span class="text-[10px] text-slate-400">WPM</span>
+</div>
+<div class="rounded-lg bg-slate-950/60 border border-slate-800/60 p-2 text-center flex flex-col justify-center">
+<span class="text-[10px] text-slate-400 uppercase font-medium">Fluency</span>
+<span class="text-base font-semibold text-emerald-400">94%</span>
+<span class="text-[10px] text-slate-400">Score</span>
+</div>
+<div class="rounded-lg bg-slate-950/60 border border-slate-800/60 p-2 text-center flex flex-col justify-center">
+<span class="text-[10px] text-slate-400 uppercase font-medium">Filler</span>
+<span class="text-base font-semibold text-slate-200">0</span>
+<span class="text-[10px] text-slate-400">Words</span>
+</div>
+</div>
+</div>
+<!-- Footer micro-action -->
+<div class="mt-4 flex items-center justify-between pt-2 border-t border-slate-800/80">
+<span class="text-xs text-slate-400">Microphone Live Active</span>
+<a class="text-xs text-sky-400 font-medium hover:text-sky-300 inline-flex items-center gap-1" href="#booth-section">
+                Open Full Booth <span class="material-symbols-outlined text-[13px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: CORE GROWTH PILLARS & UNIVERSITY IMMERSION -->
+<section class="w-full bg-[#070a12] py-14 lg:py-16 border-b border-slate-800/80">
+<div class="mx-auto w-full max-w-[1440px] px-margin flex flex-col gap-8">
+<div class="flex flex-col gap-1 max-w-3xl">
+<div class="flex items-center gap-2">
+<span class="text-[11px] uppercase tracking-widest text-sky-400 font-semibold">DON'T JUST WATCH. JUMP IN!</span>
+<span class="text-slate-600">•</span>
+<span class="text-[11px] uppercase tracking-widest text-slate-400 font-semibold">OUR GROWTH PROMISE</span>
+</div>
+<h2 class="text-2xl font-bold uppercase tracking-tight text-white mt-1">DEVELOPMENT &amp; HAPPINESS</h2>
+<p class="text-slate-400 text-sm">
+          InteractUp is built on three core pillars designed to make you more confident, supportive, and happy.
+        </p>
+</div>
+<!-- 3 Pillar Cards -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<!-- Pillar 1 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-6 hover:border-slate-700 transition-colors">
+<div class="flex flex-col gap-3">
+<div class="h-10 w-10 rounded-lg bg-slate-800 border border-slate-700/80 flex items-center justify-center text-sky-400">
+<span class="material-symbols-outlined text-[22px]">groups</span>
+</div>
+<h3 class="text-base font-semibold text-slate-100">Supportive Peer Network</h3>
+<p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+              No card-swapping ego. Students, MBAs, CAs, and creatives connect as genuine, supportive peers.
+            </p>
+</div>
+<div class="mt-5 pt-3 border-t border-slate-800/60">
+<span class="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">Zero-Ego Guarantee</span>
+</div>
+</div>
+<!-- Pillar 2 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-6 hover:border-slate-700 transition-colors">
+<div class="flex flex-col gap-3">
+<div class="h-10 w-10 rounded-lg bg-slate-800 border border-slate-700/80 flex items-center justify-center text-sky-400">
+<span class="material-symbols-outlined text-[22px]">record_voice_over</span>
+</div>
+<h3 class="text-base font-semibold text-slate-100">Fearless Impromptu Expression</h3>
+<p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+              Crush stage anxiety and public speaking fear in weekly certified fluency batches.
+            </p>
+</div>
+<div class="mt-5 pt-3 border-t border-slate-800/60">
+<span class="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">Certified Fluency</span>
+</div>
+</div>
+<!-- Pillar 3 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-6 hover:border-slate-700 transition-colors">
+<div class="flex flex-col gap-3">
+<div class="h-10 w-10 rounded-lg bg-slate-800 border border-slate-700/80 flex items-center justify-center text-emerald-400">
+<span class="material-symbols-outlined text-[22px]">favorite</span>
+</div>
+<h3 class="text-base font-semibold text-slate-100">Wellness &amp; Authentic Bonds</h3>
+<p class="text-slate-400 text-xs sm:text-sm leading-relaxed">
+              Curated wellness circles that provide absolute life support. Strangers become deep family.
+            </p>
+</div>
+<div class="mt-5 pt-3 border-t border-slate-800/60">
+<span class="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">Life Support Circles</span>
+</div>
+</div>
+</div>
+<!-- Metric Pills Row -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+<div class="rounded-lg bg-slate-900/40 border border-slate-800/70 p-4 flex flex-col">
+<span class="text-xl font-bold text-white">14+</span>
+<span class="text-xs text-slate-400 mt-0.5">Inclusive Initiatives</span>
+</div>
+<div class="rounded-lg bg-slate-900/40 border border-slate-800/70 p-4 flex flex-col">
+<span class="text-xl font-bold text-white">Wellness</span>
+<span class="text-xs text-slate-400 mt-0.5">Support &amp; Peer chapters</span>
+</div>
+<div class="rounded-lg bg-slate-900/40 border border-slate-800/70 p-4 flex flex-col">
+<span class="text-xl font-bold text-white">Soft Skills</span>
+<span class="text-xs text-slate-400 mt-0.5">Fluency &amp; Impromptu debates</span>
+</div>
+<div class="rounded-lg bg-slate-900/40 border border-slate-800/70 p-4 flex flex-col">
+<span class="text-xl font-bold text-white">100% Free</span>
+<span class="text-xs text-slate-400 mt-0.5">Designed For All Student Builders</span>
+</div>
+</div>
+<!-- Featured Banner: University Immersion -->
+<div class="relative overflow-hidden rounded-xl bg-slate-900/80 border border-slate-800 p-5 shadow-sm">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+<div class="flex flex-col gap-1 max-w-3xl">
+<div class="flex items-center gap-2">
+<span class="text-[10px] uppercase tracking-widest text-sky-400 font-semibold">Featured Immersion Chapter</span>
+</div>
+<h3 class="text-base sm:text-lg font-semibold text-slate-100">
+              🏛️ University Immersion Program New Delhi Edition
+            </h3>
+<p class="text-xs sm:text-sm text-slate-400">
+              Institutional Experiential Learning • Pedagogy, Market Sprints, Mind Games &amp; Cultural Immersion
+            </p>
+</div>
+<a class="inline-flex items-center gap-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-4 py-2 text-xs sm:text-sm font-medium text-slate-200 hover:text-white transition-all shrink-0" href="immersion.html">
+<span>↗ Open Full Page</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: INTERACTIVE UPSKILL TOOLS SUITE -->
+<section class="w-full bg-[#090d16] py-14 lg:py-16 border-b border-slate-800/80">
+<div class="mx-auto w-full max-w-[1440px] px-margin flex flex-col gap-10">
+<!-- Module 1: 30s Speaker Booth -->
+<div class="flex flex-col gap-6 rounded-xl bg-slate-900/60 border border-slate-800 p-6 sm:p-8" id="booth-section">
+<div class="flex flex-col gap-1">
+<span class="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">STAGE ANXIETY ANNIHILATOR</span>
+<h2 class="text-2xl font-bold uppercase tracking-tight text-white">THE 30-SECOND SPEAKER BOOTH</h2>
+<p class="text-slate-400 text-sm max-w-3xl">
+            Ditch the speech jitters. Click "Start Challenge", get a spontaneous Gen-Z topic, speak for 30 seconds, and get an instant confidence diagnostic scorecard.
+          </p>
+<div class="flex flex-wrap gap-4 text-xs text-slate-400 pt-1">
+<span class="inline-flex items-center gap-1"><strong class="text-slate-200">Real-Time Waveform:</strong> Watch your vocal frequency paint neon visual waves.</span>
+<span class="inline-flex items-center gap-1"><strong class="text-slate-200">Diagnostic Metrics:</strong> Track your filler words, speed, and confidence level.</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Active Booth Console -->
+<div class="lg:col-span-7 flex flex-col gap-4 rounded-xl bg-slate-950/70 border border-slate-800 p-5">
+<div class="flex items-center justify-between">
+<span class="inline-flex items-center gap-1.5 rounded-full bg-slate-800/80 border border-slate-700/60 px-2.5 py-0.5 text-[11px] text-slate-300 font-medium">
+<span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                Microphone Ready
+              </span>
+<span class="text-base font-mono font-semibold text-sky-400" id="booth-timer">30s</span>
+</div>
+<div class="flex flex-col gap-1 rounded-lg bg-slate-900/60 border border-slate-800/60 p-3">
+<span class="text-[10px] text-slate-400 uppercase font-medium">Your Impromptu Topic:</span>
+<p class="text-sm font-medium text-slate-200" id="booth-topic-text">
+                Click "Start Recording" to generate challenge topic...
+              </p>
+</div>
+<!-- Waveform Canvas Mock -->
+<div class="flex h-16 items-center justify-center gap-1.5 rounded-lg bg-slate-900/40 border border-slate-800/50 px-4">
+<div class="h-3 w-1 bg-slate-700 rounded-full"></div>
+<div class="h-6 w-1 bg-slate-600 rounded-full"></div>
+<div class="h-10 w-1 bg-sky-500 rounded-full"></div>
+<div class="h-14 w-1 bg-sky-400 rounded-full"></div>
+<div class="h-5 w-1 bg-slate-600 rounded-full"></div>
+<div class="h-12 w-1 bg-sky-500 rounded-full"></div>
+<div class="h-8 w-1 bg-slate-600 rounded-full"></div>
+<div class="h-14 w-1 bg-sky-400 rounded-full"></div>
+<div class="h-4 w-1 bg-slate-700 rounded-full"></div>
+<div class="h-10 w-1 bg-sky-500 rounded-full"></div>
+<div class="h-6 w-1 bg-slate-600 rounded-full"></div>
+<div class="h-3 w-1 bg-slate-700 rounded-full"></div>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3 flex flex-col gap-1">
+<span class="text-[10px] font-semibold text-slate-400 uppercase">🎙️ LIVE SPEECH TRANSCRIPTION:</span>
+<p class="text-xs text-slate-300 italic" id="booth-transcript">
+                Listening for your speech... Start talking on your topic!
+              </p>
+</div>
+<div class="flex flex-wrap gap-2.5 pt-1">
+<button class="inline-flex items-center gap-1.5 rounded-md bg-sky-500 hover:bg-sky-400 px-4 py-2 text-xs font-semibold text-slate-950 transition-all shadow-sm" id="btn-start-booth" type="button">
+<span class="material-symbols-outlined text-[16px]">mic</span>
+<span>Start 30s Challenge</span>
+</button>
+<button class="inline-flex items-center gap-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3.5 py-2 text-xs font-medium text-slate-300 hover:text-white transition-all" id="btn-reset-booth" type="button">
+<span>Try Again</span>
+</button>
+</div>
+</div>
+<!-- Scorecard Output -->
+<div class="lg:col-span-5 flex flex-col gap-4 rounded-xl bg-slate-950/70 border border-slate-800 p-5">
+<div class="flex flex-col">
+<span class="text-[10px] uppercase tracking-wider text-emerald-400 font-semibold">SPEECH COMPLETED!</span>
+<h3 class="text-base font-semibold text-slate-100">YOUR UP-SKILLING DIAGNOSTIC</h3>
+</div>
+<div class="grid grid-cols-2 gap-2.5">
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3 flex flex-col">
+<span class="text-base font-semibold text-slate-100" id="diag-fluency">92/100</span>
+<span class="text-xs text-slate-400">Fluency Score</span>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3 flex flex-col">
+<span class="text-base font-semibold text-emerald-400" id="diag-relevance">High</span>
+<span class="text-xs text-slate-400">Topic Relevance</span>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3 flex flex-col">
+<span class="text-base font-semibold text-slate-100" id="diag-pace">142 WPM</span>
+<span class="text-xs text-slate-400">Pace (WPM)</span>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3 flex flex-col">
+<span class="text-base font-semibold text-slate-200" id="diag-filler">1</span>
+<span class="text-xs text-slate-400">Filler Words</span>
+</div>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3 flex flex-col gap-1">
+<span class="text-[10px] text-slate-400 uppercase font-semibold">Captured Speech:</span>
+<p class="text-xs text-slate-300" id="diag-captured">
+                Ready to evaluate your impromptu delivery.
+              </p>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<a class="inline-flex w-full items-center justify-center gap-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 py-2 text-xs font-medium text-slate-200 hover:text-white transition-all" href="https://chat.whatsapp.com/DP8whg5bU2RAB50nalQCEU?mode=ac_t" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[16px] text-emerald-400">share</span>
+<span>Share on WhatsApp</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Module 2: Streak Rewards Ladder -->
+<div class="flex flex-col gap-6 rounded-xl bg-slate-900/60 border border-slate-800 p-6 sm:p-8">
+<div class="flex flex-col gap-1">
+<span class="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">STREAK REWARDS LADDER</span>
+<h2 class="text-2xl font-bold uppercase tracking-tight text-white">CERTIFICATE STREAK SYSTEM</h2>
+<p class="text-slate-400 text-sm max-w-3xl">
+            Consistent winning requires extreme discipline. Win soft-skill competitions, fluency debates, and active showcases to move up the ladder and claim secure, verified achievement certificates.
+          </p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-2">
+<div class="rounded-lg bg-slate-950/60 border border-slate-800/60 p-3.5">
+<strong class="text-xs font-semibold text-slate-200 block">Pauses on Loss:</strong>
+<span class="text-xs text-slate-400">Losing does NOT reset your rank! Your level is saved.</span>
+</div>
+<div class="rounded-lg bg-slate-950/60 border border-slate-800/60 p-3.5">
+<strong class="text-xs font-semibold text-slate-200 block">Resume Journey:</strong>
+<span class="text-xs text-slate-400">Your next victory picks up exactly where your streak paused.</span>
+</div>
+<div class="rounded-lg bg-slate-950/60 border border-slate-800/60 p-3.5">
+<strong class="text-xs font-semibold text-slate-200 block">LinkedIn Verification:</strong>
+<span class="text-xs text-slate-400">Every certificate includes a secure database verification ID for resumes and job applications.</span>
+</div>
+</div>
+</div>
+<!-- Interactive Streak Simulator -->
+<div class="rounded-xl bg-slate-950/70 border border-slate-800 p-5 flex flex-col gap-4">
+<div class="flex flex-wrap items-center justify-between gap-3">
+<div>
+<h3 class="text-sm font-semibold text-slate-100">Streak Simulator</h3>
+<p class="text-xs text-slate-400">Welcome to the InteractUp Streak Simulator! Win or lose matches to view our locked progress system in action.</p>
+</div>
+<div class="flex items-center gap-2">
+<button class="rounded-md bg-sky-500 hover:bg-sky-400 px-3 py-1.5 text-xs font-semibold text-slate-950 transition-all shadow-sm" id="btn-win-match" type="button">Win Match</button>
+<button class="rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-200 transition-all" id="btn-lose-match" type="button">Lose Match</button>
+<button class="rounded-md bg-slate-900 border border-slate-800 px-2.5 py-1.5 text-xs text-slate-400 hover:text-slate-200 transition-all" id="btn-reset-streak" type="button">Reset</button>
+</div>
+</div>
+<!-- Simulator Status Pills -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2.5">
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3">
+<span class="text-[10px] text-slate-400 uppercase font-medium">Current Level</span>
+<div class="text-sm font-semibold text-slate-100" id="streak-level-text">Newcomer</div>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3">
+<span class="text-[10px] text-slate-400 uppercase font-medium">Win Streak</span>
+<div class="text-sm font-semibold text-sky-400" id="streak-count-text">0</div>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3">
+<span class="text-[10px] text-slate-400 uppercase font-medium">Streak Status</span>
+<div class="text-sm font-semibold text-emerald-400" id="streak-status-text">Active Journey</div>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3">
+<span class="text-[10px] text-slate-400 uppercase font-medium">Certificate Unlock</span>
+<div class="text-sm font-semibold text-slate-200" id="streak-cert-text">3 Wins Needed</div>
+</div>
+</div>
+<!-- Milestones Track -->
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-1">
+<div class="rounded-lg bg-slate-900/50 border border-slate-800/60 p-3 flex items-center gap-2.5" id="milestone-1">
+<span class="material-symbols-outlined text-sky-400 text-[18px]">military_tech</span>
+<div>
+<span class="text-xs font-semibold block text-slate-200">Bronze Fluency</span>
+<span class="text-[10px] text-slate-400">3 Wins (Novice)</span>
+</div>
+</div>
+<div class="rounded-lg bg-slate-900/50 border border-slate-800/60 p-3 flex items-center gap-2.5 opacity-50" id="milestone-2">
+<span class="material-symbols-outlined text-slate-500 text-[18px]">workspace_premium</span>
+<div>
+<span class="text-xs font-semibold block text-slate-200">Silver Casing</span>
+<span class="text-[10px] text-slate-400">7 Wins (Adept)</span>
+</div>
+</div>
+<div class="rounded-lg bg-slate-900/50 border border-slate-800/60 p-3 flex items-center gap-2.5 opacity-50" id="milestone-3">
+<span class="material-symbols-outlined text-slate-500 text-[18px]">shield</span>
+<div>
+<span class="text-xs font-semibold block text-slate-200">Gold Orator</span>
+<span class="text-[10px] text-slate-400">12 Wins (Master)</span>
+</div>
+</div>
+<div class="rounded-lg bg-slate-900/50 border border-slate-800/60 p-3 flex items-center gap-2.5 opacity-50" id="milestone-4">
+<span class="material-symbols-outlined text-slate-500 text-[18px]">diamond</span>
+<div>
+<span class="text-xs font-semibold block text-slate-200">Sovereign Fellow</span>
+<span class="text-[10px] text-slate-400">20 Wins (Guild)</span>
+</div>
+</div>
+</div>
+<!-- Simulation Feed log -->
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3">
+<span class="text-[10px] text-slate-400 uppercase font-semibold">Simulation Feed:</span>
+<p class="text-xs text-slate-300 mt-0.5" id="streak-feed-log">
+              Welcome to the InteractUp Streak Simulator! Win or lose matches to view our locked progress system in action.
+            </p>
+</div>
+</div>
+</div>
+<!-- Module 3: Viral LinkedIn Portfolio Builder -->
+<div class="flex flex-col gap-6 rounded-xl bg-slate-900/60 border border-slate-800 p-6 sm:p-8">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="inline-flex h-5 w-5 items-center justify-center rounded bg-[#0A66C2] text-white font-bold text-[11px]">in</span>
+<span class="text-[11px] uppercase tracking-wider text-slate-300 font-semibold">VIRAL LINKEDIN PORTFOLIO BUILDER</span>
+</div>
+<p class="text-slate-400 text-sm max-w-3xl">
+            Convert your upskilling streaks and weekly casing wins into highly engaging personal branding content instantly.
+          </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+<!-- Builder Inputs -->
+<div class="lg:col-span-6 flex flex-col gap-4 rounded-xl bg-slate-950/70 border border-slate-800 p-5">
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-medium text-slate-200" for="select-accomplishment">Select Your Accomplishment</label>
+<select class="rounded-lg bg-slate-900 border border-slate-800 p-2.5 text-xs text-slate-200 focus:outline-none focus:border-slate-700" id="select-accomplishment">
+<option value="Completed weekly Fluency Debate Session">Completed weekly Fluency Debate Session</option>
+<option value="Unlocked verified Streak Rewards Certificate">Unlocked verified Streak Rewards Certificate</option>
+<option value="Solved a corporate case study casing challenge">Solved a corporate case study casing challenge</option>
+<option value="Shared a wellness milestone in Connect Circle">Shared a wellness milestone in Connect Circle</option>
+<option value="Pitched a co-created startup idea at Hub">Pitched a co-created startup idea at Hub</option>
+</select>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="text-xs font-medium text-slate-200" for="input-win-desc">Describe Your Win in 1 Sentence</label>
+<input class="rounded-lg bg-slate-900 border border-slate-800 p-2.5 text-xs text-slate-200 placeholder:text-slate-500 focus:outline-none focus:border-slate-700" id="input-win-desc" placeholder="e.g. Spoke for 30 minutes without reading notes and received unanimous peer citations." type="text" value="Conquered 3 years of stage anxiety in my first 30s impromptu debate round."/>
+</div>
+<button class="inline-flex items-center justify-center gap-1.5 rounded-md bg-sky-500 hover:bg-sky-400 px-4 py-2.5 text-xs font-semibold text-slate-950 transition-all shadow-sm" id="btn-generate-post" type="button">
+<span class="material-symbols-outlined text-[16px]">auto_fix_high</span>
+<span>Generate Copywriter Post</span>
+</button>
+</div>
+<!-- Preview Card -->
+<div class="lg:col-span-6 flex flex-col gap-4 rounded-xl bg-slate-950/70 border border-slate-800 p-5">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="flex h-8 w-8 items-center justify-center rounded-full bg-slate-800 border border-slate-700 text-slate-200 font-semibold text-xs">
+                  IB
+                </div>
+<div class="flex flex-col">
+<span class="text-xs font-semibold text-slate-200">InteractUp Student Builder</span>
+<span class="text-[10px] text-slate-400">Upskilling in Soft Skills &amp; Impromptu Debating</span>
+</div>
+</div>
+<span class="text-[10px] text-slate-500">Just now • 🌐</span>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-3.5">
+<p class="text-xs text-slate-300 whitespace-pre-line leading-relaxed" id="linkedin-preview-text">
+                Click "Generate" to format your custom personal branding post...
+              </p>
+</div>
+<div class="flex items-center justify-between pt-1">
+<button class="inline-flex items-center gap-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-200 hover:text-white transition-all" id="btn-copy-post" type="button">
+<span class="material-symbols-outlined text-[15px]">content_copy</span>
+<span id="copy-btn-label">Copy Post Content</span>
+</button>
+<span class="text-xs text-emerald-400 font-medium hidden" id="copy-alert">Copied!</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Module 4: Find Your Perfect Circle Wizard -->
+<div class="flex flex-col gap-6 rounded-xl bg-slate-900/60 border border-slate-800 p-6 sm:p-8" id="wizard-section">
+<div class="flex flex-col gap-1">
+<span class="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">COMMUNITY MATCHMAKING</span>
+<h2 class="text-2xl font-bold uppercase tracking-tight text-white">FIND YOUR PERFECT CIRCLE</h2>
+<p class="text-slate-400 text-sm max-w-2xl">
+            Answer 3 brief questions to determine which InteractUp initiatives suit your immediate goals.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<!-- Step 1 -->
+<div class="flex flex-col gap-2.5 rounded-lg bg-slate-950/70 border border-slate-800 p-4">
+<span class="text-xs font-semibold text-slate-200">1. What is your current profile?</span>
+<div class="flex flex-col gap-1.5" id="wizard-q1">
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input checked="" class="accent-sky-500" name="q1" type="radio" value="College / University Student"/>
+<span class="text-xs text-slate-300">College / University Student</span>
+</label>
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input class="accent-sky-500" name="q1" type="radio" value="MBA Student, CA, or Finance Professional"/>
+<span class="text-xs text-slate-300">MBA Student, CA, or Finance</span>
+</label>
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input class="accent-sky-500" name="q1" type="radio" value="Early Stage Founder or Entrepreneur"/>
+<span class="text-xs text-slate-300">Founder or Entrepreneur</span>
+</label>
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input class="accent-sky-500" name="q1" type="radio" value="General Corporate Working Professional"/>
+<span class="text-xs text-slate-300">Corporate Working Professional</span>
+</label>
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input class="accent-sky-500" name="q1" type="radio" value="Creative Writer, Actor, or Artist"/>
+<span class="text-xs text-slate-300">Creative Writer, Actor, Artist</span>
+</label>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col gap-2.5 rounded-lg bg-slate-950/70 border border-slate-800 p-4">
+<span class="text-xs font-semibold text-slate-200">2. What is your highest priority?</span>
+<div class="flex flex-col gap-1.5" id="wizard-q2">
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input checked="" class="accent-sky-500" name="q2" type="radio" value="Impromptu Speaking, Stage Fear &amp; Fluency"/>
+<span class="text-xs text-slate-300">Impromptu Speaking &amp; Fluency</span>
+</label>
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input class="accent-sky-500" name="q2" type="radio" value="Personal Branding &amp; LinkedIn Networks"/>
+<span class="text-xs text-slate-300">Personal Brand &amp; LinkedIn</span>
+</label>
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input class="accent-sky-500" name="q2" type="radio" value="Mental Wellness, Support &amp; True Friends"/>
+<span class="text-xs text-slate-300">Wellness &amp; True Friends</span>
+</label>
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input class="accent-sky-500" name="q2" type="radio" value="Corporate Casing, Excel &amp; Valuation Modelling"/>
+<span class="text-xs text-slate-300">Corporate Casing &amp; Models</span>
+</label>
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input class="accent-sky-500" name="q2" type="radio" value="Pitching Startups &amp; Raising Venture Funding"/>
+<span class="text-xs text-slate-300">Pitching Startups &amp; Funding</span>
+</label>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col gap-2.5 rounded-lg bg-slate-950/70 border border-slate-800 p-4">
+<span class="text-xs font-semibold text-slate-200">3. Weekly commitment capability?</span>
+<div class="flex flex-col gap-1.5" id="wizard-q3">
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input checked="" class="accent-sky-500" name="q3" type="radio" value="Highly consistent"/>
+<span class="text-xs text-slate-300">Highly consistent: Weekly meetings</span>
+</label>
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input class="accent-sky-500" name="q3" type="radio" value="Flexible"/>
+<span class="text-xs text-slate-300">Flexible: Bi-weekly workshops</span>
+</label>
+<label class="flex items-center gap-2 rounded-md bg-slate-900/60 border border-slate-800/60 p-2 cursor-pointer hover:bg-slate-800/50">
+<input class="accent-sky-500" name="q3" type="radio" value="Casual"/>
+<span class="text-xs text-slate-300">Casual: Weekend debates</span>
+</label>
+</div>
+</div>
+</div>
+<!-- Curated Result Box -->
+<div class="rounded-xl bg-slate-950/70 border border-slate-800 p-5 flex flex-col gap-4">
+<div class="flex flex-wrap items-center justify-between gap-3">
+<div class="flex flex-col">
+<span class="text-[10px] text-slate-400 uppercase font-semibold">Recommendation Engine</span>
+<h3 class="text-sm font-semibold text-slate-100">Your Curated Initiatives Match</h3>
+</div>
+<button class="rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1 text-xs text-slate-300 hover:text-white transition-all" id="btn-restart-quiz" type="button">Restart Quiz</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="wizard-results-container">
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-4 flex flex-col justify-between">
+<div>
+<span class="rounded bg-sky-500/10 border border-sky-500/20 px-2 py-0.5 text-[10px] text-sky-400 font-medium uppercase">Top Primary Chapter</span>
+<h4 class="text-sm font-semibold text-slate-100 mt-2" id="match-primary-title">Impromptu Fluency Arena</h4>
+<p class="text-xs text-slate-400 mt-1" id="match-primary-desc">Weekly live batched debate battles designed to eliminate stage anxiety in college students.</p>
+</div>
+<div class="mt-4 pt-2">
+<a class="inline-flex items-center gap-1 text-xs font-medium text-sky-400 hover:text-sky-300" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener noreferrer" target="_blank">
+<span>Join Cohort Table on WhatsApp</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-4 flex flex-col justify-between">
+<div>
+<span class="rounded bg-slate-800 border border-slate-700 px-2 py-0.5 text-[10px] text-slate-300 font-medium uppercase">Complementary Circle</span>
+<h4 class="text-sm font-semibold text-slate-100 mt-2" id="match-secondary-title">Connect Circle &amp; Wellness Chapter</h4>
+<p class="text-xs text-slate-400 mt-1" id="match-secondary-desc">Zero-ego safe space for late night check-ins, authentic bonds, and mutual encouragement.</p>
+</div>
+<div class="mt-4 pt-2">
+<a class="inline-flex items-center gap-1 text-xs font-medium text-slate-300 hover:text-white" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener noreferrer" target="_blank">
+<span>Connect With Peers</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Active Peers Online Matching Profile -->
+<div class="flex flex-col gap-2 pt-2 border-t border-slate-800/80">
+<h4 class="text-[11px] uppercase tracking-wider text-slate-300 font-semibold">ACTIVE PEERS ONLINE NOW MATCHING YOUR PROFILE</h4>
+<p class="text-xs text-slate-400">
+              Connect casually with these modern student builders on WhatsApp to discuss upskilling or attend a weekend table together.
+            </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mt-1">
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-2.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="h-7 w-7 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center font-medium text-slate-200 text-xs">AR</div>
+<div class="flex flex-col">
+<span class="text-xs font-medium text-slate-200">Aarav R.</span>
+<span class="text-[10px] text-slate-400">SRCC '26 • Debater</span>
+</div>
+</div>
+<a class="text-slate-400 hover:text-sky-400" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span></a>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-2.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="h-7 w-7 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center font-medium text-slate-200 text-xs">TS</div>
+<div class="flex flex-col">
+<span class="text-xs font-medium text-slate-200">Tanvi S.</span>
+<span class="text-[10px] text-slate-400">BITS Pilani • Founder</span>
+</div>
+</div>
+<a class="text-slate-400 hover:text-sky-400" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span></a>
+</div>
+<div class="rounded-lg bg-slate-900/60 border border-slate-800/60 p-2.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="h-7 w-7 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center font-medium text-slate-200 text-xs">MK</div>
+<div class="flex flex-col">
+<span class="text-xs font-medium text-slate-200">Mohit K.</span>
+<span class="text-[10px] text-slate-400">IIM-A Cohort • Casing</span>
+</div>
+</div>
+<a class="text-slate-400 hover:text-sky-400" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span></a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: ANNOUNCEMENTS & EVENT GALLERY -->
+<section class="w-full bg-[#070a12] py-14 lg:py-16 border-b border-slate-800/80">
+<div class="mx-auto w-full max-w-[1440px] px-margin flex flex-col gap-10">
+<!-- Live Archive / Gallery -->
+<div class="flex flex-col gap-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div class="flex flex-col gap-1">
+<span class="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">COMMUNITY LIVE ARCHIVE</span>
+<h2 class="text-2xl font-bold uppercase tracking-tight text-white">THE LIVE EXPERIENCE GALLERY</h2>
+<p class="text-slate-400 text-sm max-w-2xl">
+              Real-life glimpses of our masterclasses, mock presses, debate battles, and offline networking chapters.
+            </p>
+</div>
+<div class="flex flex-wrap items-center gap-1.5">
+<button class="rounded-md bg-slate-800 border border-slate-700 px-3 py-1 text-xs font-medium text-white" type="button">All Archive</button>
+<button class="rounded-md bg-slate-900/60 border border-slate-800 px-3 py-1 text-xs text-slate-400 hover:text-white" type="button">Leader Talks</button>
+<button class="rounded-md bg-slate-900/60 border border-slate-800 px-3 py-1 text-xs text-slate-400 hover:text-white" type="button">Debates &amp; Battles</button>
+<button class="rounded-md bg-slate-900/60 border border-slate-800 px-3 py-1 text-xs text-slate-400 hover:text-white" type="button">Reels &amp; Clips</button>
+<button class="rounded-md bg-slate-900/60 border border-slate-800 px-3 py-1 text-xs text-slate-400 hover:text-white" type="button">Workshops &amp; Meetups</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<div class="group relative overflow-hidden rounded-xl bg-slate-900 border border-slate-800">
+<img class="h-60 w-full object-cover transition-transform duration-500 group-hover:scale-102" data-alt="Vibrant student tech masterclass in New Delhi with passionate speaker gesturing on stage surrounded by modern neon ambient lighting and engaged university participants listening attentively." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxbDUTMW_oPMq8GbV11SSrRRytzf1Q_dz532BeFK2pYE8C7Lw2MiPT3JuxdpAajRoNxuo6N8Yfq88zMnL6ycOXV-VNpijKSBpS7dqIX3pZ4jBJ27CeYzVeV9nu8dcXaW29Ek-U7FL9CrGHj5feYZIEwVFfnlwMU_2dEutXb7wQSZOmX7Qt9E3XvD0WwAF27ND_giODnTkYGMVNPMGVf1HAA7SeRJG_fPnv_5jAvJY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent p-4 flex flex-col justify-end">
+<span class="text-[10px] text-sky-400 font-semibold uppercase tracking-wider">New Delhi Chapter</span>
+<h4 class="text-sm font-semibold text-white">Impromptu Orator Finals 2026</h4>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-slate-900 border border-slate-800">
+<img class="h-60 w-full object-cover transition-transform duration-500 group-hover:scale-102" data-alt="High energy university debate battle in an auditorium with students actively taking notes and speaking at podium under dark cyan stage lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpzsidPqBfgUsagCn_CWdKdWihqNDuWhbhvlPdhfGmUozg9ijmYrC4VVMa7dRQDqkrcm2WNx7LOvdymUsNsrP6VI_mU2LlIMEmzvmbbJ03CwvBkFmtSNBIeWnuQxyS5NjmO4_xN7XrhPLKLkO17flbyX9IVz7GyHGxGdnhKL1FoNbEPVivsqSAQNl9a2aIe1SnOq1GIAasYcpWIZo4YaLWXx4Rm9JRHJzjnPDKlsY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent p-4 flex flex-col justify-end">
+<span class="text-[10px] text-slate-300 font-semibold uppercase tracking-wider">Mock Press Arena</span>
+<h4 class="text-sm font-semibold text-white">Venture Pitching &amp; Casing Showcase</h4>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-xl bg-slate-900 border border-slate-800">
+<img class="h-60 w-full object-cover transition-transform duration-500 group-hover:scale-102" data-alt="Close-knit student group smiling during a casual offline cafe wellness mixer in Bangalore with laptops and notebooks open on rustic table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5XKNyfch3x4XBSADh4xsycBZY73AUQ9xQ20wTsy6p5P4vqa69imODnhaYNHI1zx1bYvTkIx60s2M_CM6BobtxzIZZStGwBgaRuD4uER9LULw8EWVkIUM3wBUbjkRmRBTXC6U1zTEECSNfsXwQ_0xFiad10CqO5GuSrV393OkxqfSOwRwcV5jOUxnj0Q_arsSQWvGF0CFcmWjbsju4y4GdtnzBPu4ZUxG20mZClJ4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent p-4 flex flex-col justify-end">
+<span class="text-[10px] text-emerald-400 font-semibold uppercase tracking-wider">Bangalore Chapter</span>
+<h4 class="text-sm font-semibold text-white">Connect Circle &amp; Authentic Peer Mixer</h4>
+</div>
+</div>
+</div>
+</div>
+<!-- Live Hub Console: Announcements -->
+<div class="flex flex-col gap-6">
+<div class="flex flex-col gap-1">
+<span class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">LIVE HUB CONSOLE</span>
+<h2 class="text-2xl font-bold uppercase tracking-tight text-white">ANNOUNCEMENTS &amp; NEWSLETTERS</h2>
+<p class="text-slate-400 text-sm max-w-2xl">
+            Stay updated with live community milestones, debate schedules, and open workshop slots.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+<!-- Card 1 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-6">
+<div class="flex flex-col gap-2">
+<span class="text-[10px] text-sky-400 font-semibold uppercase tracking-wider">Active Slots May 2026</span>
+<h3 class="text-base font-semibold text-slate-100">Mrs. Shukla's Fluency Chapters: Mon/Wed Slots Open</h3>
+<p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Mrs. Shweta Shukla has opened 2 remaining slot allocations for the intensive impromptu speaking and operations coaching batches. Batch sizes are strictly capped at 4 people to maximize diagnostics.
+              </p>
+</div>
+<div class="mt-4 pt-2">
+<button class="rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3.5 py-1.5 text-xs font-medium text-slate-200 hover:text-white transition-all" type="button">Book Slot Allocation</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-6">
+<div class="flex flex-col gap-2">
+<span class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider">Community Update May 2026</span>
+<h3 class="text-base font-semibold text-slate-100">Connect Circle: City Chapter Bangalore Meetup</h3>
+<p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                Announcing the offline Bangalore Chapter mixer for CA, MBA, and tech builders next weekend. Exchange zero-ego referrals, share CV diagnostics, and build real human support chapters.
+              </p>
+</div>
+<div class="mt-4 pt-2">
+<a class="inline-flex rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3.5 py-1.5 text-xs font-medium text-slate-200 hover:text-white transition-all" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener noreferrer" target="_blank">Request Invite</a>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-6">
+<div class="flex flex-col gap-2">
+<span class="text-[10px] text-emerald-400 font-semibold uppercase tracking-wider">Global Achievement May 2026</span>
+<h3 class="text-base font-semibold text-slate-100">InteractUp Crosses 5,000 Confident Builders</h3>
+<p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                We are thrilled to celebrate reaching 5,000 active members in our virtual community! Together, we have solved over 400 business casing outlines and helped 300+ students conquer stage anxiety.
+              </p>
+</div>
+<div class="mt-4 pt-2">
+<span class="text-xs text-emerald-400 font-medium">🌟 5,000 Verified Milestone Conquered</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: CO-CREATION & THOUGHT LEADERSHIP HUBS -->
+<section class="w-full bg-[#090d16] py-14 lg:py-16 border-b border-slate-800/80">
+<div class="mx-auto w-full max-w-[1440px] px-margin grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Builders Launchpad -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-6 sm:p-8">
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1">
+<span class="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">BUILDERS LAUNCHPAD</span>
+<h2 class="text-xl sm:text-2xl font-bold uppercase tracking-tight text-white">STARTUP LAUNCHPAD</h2>
+<p class="text-slate-400 text-sm">
+              Turn theories into real execution. Co-create early-stage products and track operational checklists.
+            </p>
+</div>
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-2">
+<h3 class="text-xs font-semibold text-slate-200">Startup Check-in Guidelines</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Our weekly peer checking session focuses on getting early feedback, resolving launch roadblocks, and building minimum viable products. Zero transactional card-swapping. Just peer ownership.
+            </p>
+<ul class="flex flex-col gap-1.5 mt-1 text-xs text-slate-300">
+<li><strong class="text-slate-200">MVP Testing:</strong> Launch a functional, simple mockup of your business to the community.</li>
+<li><strong class="text-slate-200">Co-Founder Matchmaking:</strong> Interconnect with CA, MBA, and tech minds who match your missing operating qualities.</li>
+<li><strong class="text-slate-200">Venture Pitching:</strong> Share outlines and pitch files inside safe weekend showcases.</li>
+</ul>
+</div>
+</div>
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mt-4">
+<div class="flex flex-col">
+<h4 class="text-xs font-semibold text-slate-200">Co-Founder Matching Portal</h4>
+<p class="text-[11px] text-slate-400">Submit your startup idea outline and list what operational skills you are seeking.</p>
+</div>
+<a class="rounded-md bg-sky-500 hover:bg-sky-400 px-3.5 py-2 text-xs font-semibold text-slate-950 transition-all shrink-0" href="https://forms.gle/HYiU5XBBmQqhFTzx6" rel="noopener noreferrer" target="_blank">
+            Submit Pitch Deck
+          </a>
+</div>
+</div>
+<!-- Peer Intellectual Hub: Mind Nutrients -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-6 sm:p-8">
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1">
+<span class="text-[11px] uppercase tracking-wider text-slate-300 font-semibold">PEER INTELLECTUAL HUB</span>
+<h2 class="text-xl sm:text-2xl font-bold uppercase tracking-tight text-white">MIND NUTRIENTS</h2>
+<p class="text-slate-400 text-sm">
+              Weekly peer sharing batched sessions where builders take turns teaching complex modern casing frameworks.
+            </p>
+</div>
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-2">
+<h3 class="text-xs font-semibold text-slate-200">How Mind Nutrients Operates</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Every week, groups of 6-7 student builders pick complex modern topics (operations, casing frameworks, startup models, valuation) to study independently and then teach in 10 minutes.
+            </p>
+<div class="flex flex-col gap-1.5 mt-1 text-xs text-slate-300">
+<span class="flex items-center gap-1.5">💡 Refines rapid thought structuring under strict timers.</span>
+<span class="flex items-center gap-1.5">💡 Accelerates upskilling by teaching others what you learn.</span>
+<span class="flex items-center gap-1.5">💡 Builds lasting, zero-jealousy professional networks.</span>
+</div>
+</div>
+</div>
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mt-4">
+<div class="flex flex-col">
+<h4 class="text-xs font-semibold text-slate-200">Apply to Invite-Only Circle</h4>
+<p class="text-[11px] text-slate-400">To preserve high-quality sharing Batches are strictly invite-only.</p>
+</div>
+<a class="rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3.5 py-2 text-xs font-semibold text-slate-200 hover:text-white transition-all shrink-0" href="https://forms.gle/HPDf9FKAobU9k91t7" rel="noopener noreferrer" target="_blank">
+            Apply for Invite Allocation
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: NATIONAL CORE COMMITTEE & CAREER VAULT -->
+<section class="w-full bg-[#070a12] py-14 lg:py-16 border-b border-slate-800/80">
+<div class="mx-auto w-full max-w-[1440px] px-margin flex flex-col gap-8">
+<div class="flex flex-col gap-1">
+<div class="flex items-center gap-2">
+<span class="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">LEADERSHIP &amp; GOVERNANCE</span>
+<span class="text-slate-600">•</span>
+<span class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">EXECUTIVE &amp; VOLUNTEER PRIVILEGE CHARTER</span>
+</div>
+<h2 class="text-2xl font-bold uppercase tracking-tight text-white mt-1">NATIONAL CORE COMMITTEE MEMBERS</h2>
+<p class="text-slate-400 text-sm max-w-3xl">
+          Meet the people who make it happen — members united by a shared purpose of empowering individuals, nurturing talent, and creating opportunities for growth.
+        </p>
+<p class="text-slate-500 text-xs">
+          Recognizing our dedicated student and alumni leadership who steered InteractUp across diverse operational tenures. If you are a member of National Core Committee and are volunteering for the NGO, you will get following benefits.
+        </p>
+</div>
+<!-- 6 Executive Honors Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+<!-- Card 1 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-5">
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="text-xl">📄</span>
+<span class="rounded bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] text-emerald-400 font-medium">🔓 Available Now</span>
+</div>
+<span class="text-[10px] text-slate-400 uppercase font-semibold">Onboarding Credential</span>
+<h3 class="text-sm font-semibold text-slate-100">Official Executive Offer Letter</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Authenticated appointment letter on formal InteractUp corporate stationery certifying your tenure, executive role, and community credentials.
+            </p>
+</div>
+<div class="mt-4 pt-3 border-t border-slate-800/60 flex items-center justify-between">
+<span class="text-[10px] text-slate-500">Corporate stationery</span>
+<button class="rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 px-2.5 py-1 text-[11px] font-medium text-sky-400 hover:text-sky-300" id="btn-open-offer-modal" type="button">Request Letter 📨</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-5">
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="text-xl">🎓</span>
+<span class="rounded bg-slate-800 border border-slate-700 px-2 py-0.5 text-[10px] text-slate-400 font-medium">🔒 Locked (Tenure)</span>
+</div>
+<span class="text-[10px] text-slate-400 uppercase font-semibold">End of Tenure</span>
+<h3 class="text-sm font-semibold text-slate-100">Certificate of Tenure Completion</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Formal institutional accreditation awarded upon successful conclusion of your official executive tenure with a verifiable verification code.
+            </p>
+</div>
+<div class="mt-4 pt-3 border-t border-slate-800/60">
+<span class="text-[10px] text-slate-500">Includes verifiable credential code</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-5">
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="text-xl">🖋️</span>
+<span class="rounded bg-slate-800 border border-slate-700 px-2 py-0.5 text-[10px] text-slate-300 font-medium">🔒 Performance Based</span>
+</div>
+<span class="text-[10px] text-slate-400 uppercase font-semibold">Founder's Office</span>
+<h3 class="text-sm font-semibold text-slate-100">Letter of Recommendation (LOR)</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Bespoke executive reference letter signed by Founders &amp; Board of Directors for university admissions, venture grants, and leadership roles. Authored strictly based on your performance, initiative, and appreciation standing during tenure.
+            </p>
+</div>
+<div class="mt-4 pt-3 border-t border-slate-800/60">
+<span class="text-[10px] text-slate-500">Signed by Founders &amp; Board</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-5">
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="text-xl">🌐</span>
+<span class="rounded bg-slate-800 border border-slate-700 px-2 py-0.5 text-[10px] text-slate-400 font-medium">🔒 Post-Tenure Access</span>
+</div>
+<span class="text-[10px] text-slate-400 uppercase font-semibold">Lifetime Access</span>
+<h3 class="text-sm font-semibold text-slate-100">InteractUp Executive Alum Guild</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Lifetime VIP access to our closed executive alumni directory, senior corporate mentors, venture capital syndicates, and private alumni mixers worldwide.
+            </p>
+</div>
+<div class="mt-4 pt-3 border-t border-slate-800/60">
+<span class="text-[10px] text-slate-500">Post-tenure executive network</span>
+</div>
+</div>
+<!-- Card 5 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-5">
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="text-xl">💼</span>
+<span class="rounded bg-slate-800 border border-slate-700 px-2 py-0.5 text-[10px] text-slate-300 font-medium">🔒 Sovereign Board Fund</span>
+</div>
+<span class="text-[10px] text-slate-400 uppercase font-semibold">20-Year Sovereign Board Fund</span>
+<h3 class="text-sm font-semibold text-slate-100">Board Share &amp; 20-Year Profit Endowment</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Receive annual financial distributions for 20 years post-tenure from the Sovereign Board Fund. Payout allocation is calculated based on net appreciation points, leadership tenure, and zero-infraction standing.
+            </p>
+</div>
+<div class="mt-4 pt-3 border-t border-slate-800/60">
+<span class="text-[10px] text-slate-500">Long-term board profit distribution</span>
+</div>
+</div>
+<!-- Card 6 -->
+<div class="flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 p-5">
+<div class="flex flex-col gap-2.5">
+<div class="flex items-center justify-between">
+<span class="text-xl">✨</span>
+<span class="rounded bg-slate-800 border border-slate-700 px-2 py-0.5 text-[10px] text-slate-400 font-medium">🔒 Classified Reveal</span>
+</div>
+<span class="text-[10px] text-slate-400 uppercase font-semibold">Milestone Unlocks</span>
+<h3 class="text-sm font-semibold text-slate-100">Many More Sovereign Privileges</h3>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Classified institutional benefits, founder grants, speaker fellowships, and private global roundtables will be unsealed as milestones are conquered.
+            </p>
+</div>
+<div class="mt-4 pt-3 border-t border-slate-800/60">
+<span class="text-[10px] text-slate-500">Unlocked continuously with impact milestones</span>
+</div>
+</div>
+</div>
+<!-- Volunteer Callout Card -->
+<div class="rounded-xl bg-slate-900/80 border border-slate-800 p-4 sm:p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<span class="text-2xl">🤝</span>
+<span class="text-sm font-medium text-slate-100">Want to volunteer for NGO &amp; become Core Committee Member?</span>
+</div>
+<button class="inline-flex items-center gap-1.5 rounded-md bg-slate-100 hover:bg-white px-4 py-2 text-xs font-semibold text-slate-900 transition-all" id="btn-open-vol-modal" type="button">
+<span>Confirm WhatsApp Inquiry (+91 83838 48516)</span>
+</button>
+</div>
+</div>
+</section>
+<!-- SECTION 7: PROGRESSIVE DISCLOSURE PORTAL -->
+<section class="w-full bg-[#090d16] py-14 lg:py-16">
+<div class="mx-auto w-full max-w-[1440px] px-margin flex flex-col gap-6">
+<div class="flex flex-col gap-1">
+<span class="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">OPERATIONAL DISCLOSURE PORTAL</span>
+<h2 class="text-2xl font-bold uppercase tracking-tight text-white">GOVERNANCE, MATRIX &amp; ADMIN CONSOLE</h2>
+<p class="text-slate-400 text-sm max-w-3xl">
+          Complete transparent community ledger. Switch tabs below to inspect our Demerit Policy, Leaderboards, Peer Reviews, and Master Admin Controls.
+        </p>
+</div>
+<!-- Tab Buttons -->
+<div class="flex flex-wrap items-center gap-1.5 rounded-lg bg-slate-950/80 border border-slate-800 p-1">
+<button class="portal-tab-btn rounded-md px-3.5 py-2 text-xs font-medium transition-all bg-slate-800 text-slate-100 border border-slate-700" data-target="tab-demerit" type="button">
+          ⚖️ Accountability &amp; Demerit Policy
+        </button>
+<button class="portal-tab-btn rounded-md px-3.5 py-2 text-xs font-medium text-slate-400 hover:text-white transition-all" data-target="tab-leaderboard" type="button">
+          🏆 Team Leaderboard &amp; Citations
+        </button>
+<button class="portal-tab-btn rounded-md px-3.5 py-2 text-xs font-medium text-slate-400 hover:text-white transition-all" data-target="tab-tasks" type="button">
+          🎯 Tasks &amp; Peer Reviews
+        </button>
+<button class="portal-tab-btn rounded-md px-3.5 py-2 text-xs font-medium text-slate-400 hover:text-white transition-all" data-target="tab-admin" type="button">
+          🛡️ Master Admin Console Preview
+        </button>
+</div>
+<!-- TAB CONTENT CONTAINERS -->
+<!-- TAB 1: Demerit Policy -->
+<div class="portal-tab-content flex flex-col gap-6" id="tab-demerit">
+<div class="rounded-xl bg-slate-900/60 border border-slate-800 p-6 sm:p-8 flex flex-col gap-6">
+<div class="flex flex-col gap-1">
+<span class="text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Standardized Governance Framework</span>
+<h3 class="text-lg font-semibold text-slate-100">Accountability Standing &amp; Proportionality Policy</h3>
+<p class="text-xs text-slate-400">
+              Demerit Depreciation &amp; Disciplinary Protocols
+            </p>
+</div>
+<!-- Principle 1 -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-1.5">
+<span class="text-[10px] text-sky-400 font-semibold uppercase">Principle 1</span>
+<h4 class="text-xs font-semibold text-slate-200">Non-Linear Demerit Proportionality</h4>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Demerit points are <strong>not directly 1:1 proportional to appreciation points</strong>. Earning 100 appreciation points and subsequently receiving 5 demerit points does <em>not</em> result in a simple net score of 95 points.
+            </p>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Instead, demerit points carry <strong>variable proportionality based on the operational importance and seriousness of the assigned responsibility</strong>. For critical assignments or high-impact commitments, 1 demerit point may correspond to a deduction of <strong>up to 5 appreciation points</strong>.
+            </p>
+</div>
+<!-- Principle 2: Progressive Multiplier Tiers Table -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-2">
+<span class="text-[10px] text-slate-300 font-semibold uppercase">Principle 2</span>
+<h4 class="text-xs font-semibold text-slate-200">Progressive Multiplier Tiers</h4>
+<p class="text-xs text-slate-400">
+              As negative points accumulate, the system automatically escalates the depreciation frequency across distinct penalty tiers:
+            </p>
+<div class="overflow-x-auto mt-1">
+<table class="w-full text-left text-xs">
+<thead>
+<tr class="bg-slate-900 text-slate-300 border-b border-slate-800">
+<th class="p-2.5 font-semibold">Penalty Tier</th>
+<th class="p-2.5 font-semibold">Cumulative Negative Points</th>
+<th class="p-2.5 font-semibold">Depreciation Multiplier</th>
+<th class="p-2.5 font-semibold">Net Deductive Impact</th>
+<th class="p-2.5 font-semibold">Standing Status</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-800/60">
+<tr class="hover:bg-slate-900/40">
+<td class="p-2.5 font-medium text-slate-200">Tier 1 (Base)</td>
+<td class="p-2.5 text-slate-400">1 to 10 points</td>
+<td class="p-2.5 text-sky-400 font-medium">2x Multiplier</td>
+<td class="p-2.5 text-slate-400">1 demerit reduces 2 appreciation points</td>
+<td class="p-2.5"><span class="rounded bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-emerald-400 text-[10px] font-medium">Normal Active</span></td>
+</tr>
+<tr class="hover:bg-slate-900/40">
+<td class="p-2.5 font-medium text-slate-200">Tier 2 (Elevated)</td>
+<td class="p-2.5 text-slate-400">11 to 15 points</td>
+<td class="p-2.5 text-slate-300 font-medium">3x Multiplier</td>
+<td class="p-2.5 text-slate-400">1 demerit reduces 3 appreciation points</td>
+<td class="p-2.5"><span class="rounded bg-amber-500/10 border border-amber-500/20 px-2 py-0.5 text-amber-400 text-[10px] font-medium">Advisory Watch</span></td>
+</tr>
+<tr class="hover:bg-slate-900/40">
+<td class="p-2.5 font-medium text-slate-200">Tier 3 (Critical)</td>
+<td class="p-2.5 text-slate-400">16 to 31 points</td>
+<td class="p-2.5 text-rose-400 font-medium">4x+ Multiplier</td>
+<td class="p-2.5 text-slate-400">1 demerit reduces 4+ appreciation points (accelerated)</td>
+<td class="p-2.5"><span class="rounded bg-rose-500/10 border border-rose-500/20 px-2 py-0.5 text-rose-400 text-[10px] font-medium">Strict Probation</span></td>
+</tr>
+<tr class="hover:bg-slate-900/40">
+<td class="p-2.5 font-medium text-rose-400">Tier 4 (Actionable)</td>
+<td class="p-2.5 text-rose-400 font-semibold">32+ points</td>
+<td class="p-2.5 text-rose-400 font-medium">Disciplinary Review</td>
+<td class="p-2.5 text-slate-400">Full standing suspension</td>
+<td class="p-2.5"><span class="rounded bg-rose-600 px-2 py-0.5 text-white font-medium text-[10px]">Subject to Termination</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Principle 3 -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-1.5">
+<span class="text-[10px] text-rose-400 font-semibold uppercase">Principle 3</span>
+<h4 class="text-xs font-semibold text-slate-200">32-Point Disciplinary Review &amp; Potential Termination</h4>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Any member who accumulates a cumulative total of <strong>32 or more negative points</strong> is immediately placed under <strong>Administrative Conduct Review</strong>.
+            </p>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Continuous accumulation of non-disciplinary points reflects repeated unfulfilled responsibilities or unaddressed procedural violations, and may lead to <strong>formal termination and revocation of community privileges, badges, and committee tenure</strong>.
+            </p>
+</div>
+<!-- Principle 4 -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-1.5">
+<span class="text-[10px] text-emerald-400 font-semibold uppercase">Principle 4</span>
+<h4 class="text-xs font-semibold text-slate-200">Mandatory Daily Tracker Reporting &amp; Advance Leave Protocol</h4>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Active visibility is foundational to peer leadership. <strong>Daily tracker updates are strictly mandatory for all active team members:</strong>
+</p>
+<ul class="flex flex-col gap-1.5 mt-1 text-xs text-slate-400">
+<li><strong class="text-slate-300">Daily Lead Briefing:</strong> You must inform your assigned team lead of your activities for that day — <em>even if you had zero output on that specific day</em>. Transparent communication is always respected.</li>
+<li><strong class="text-slate-300">Advance Notice for Unavailability:</strong> If you anticipate being unavailable or taking leave for <strong>2 to 3 consecutive days</strong>, you are required to inform your team lead in advance so the tracker can be officially updated with an excused mark.</li>
+<li><strong class="text-slate-300">Automated Negative Marking:</strong> If your tracker entry remains blank or unreported for any working day without verified prior notice, an <strong>automated system-generated negative marking</strong> is registered against your accountability record.</li>
+</ul>
+</div>
+<!-- Principle 5 -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-1.5">
+<span class="text-[10px] text-sky-400 font-semibold uppercase">Principle 5</span>
+<h4 class="text-xs font-semibold text-slate-200">Grievance Redressal &amp; Direct Personal Appeal</h4>
+<p class="text-xs text-slate-400 leading-relaxed">
+              InteractUp maintains a 100% fair, transparent, and empathetic community culture. <strong>You always have the right of appeal:</strong>
+</p>
+<p class="text-xs text-slate-400 leading-relaxed">
+              If you believe any system demerit point was assigned in error, due to a technical glitch, or without proper context, <strong>you can directly and personally reach out to the Admin, your President, or Secretary</strong>.
+            </p>
+<p class="text-xs text-slate-400 leading-relaxed">
+              Your concern will be evaluated objectively during executive audit sessions, and if verified, the negative point will be formally revoked and all depreciated points restored to your profile immediately.
+            </p>
+<div class="pt-2">
+<button class="rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3.5 py-1.5 text-xs font-medium text-slate-200 transition-all" type="button">Understood &amp; Acknowledge</button>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 2: Team Leaderboard & Citations -->
+<div class="portal-tab-content hidden flex-col gap-6" id="tab-leaderboard">
+<div class="rounded-xl bg-slate-900/60 border border-slate-800 p-6 sm:p-8 flex flex-col gap-6">
+<div class="flex flex-col gap-1">
+<span class="text-[10px] uppercase tracking-wider text-sky-400 font-semibold">LEADERSHIP BOARD</span>
+<h3 class="text-lg font-semibold text-slate-100">Team Appreciation Leaderboard</h3>
+<p class="text-xs text-slate-400">
+              Celebrating member ownership, consistency, and active contributions across InteractUp cohorts.
+            </p>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left text-xs">
+<thead>
+<tr class="bg-slate-900 text-slate-300 border-b border-slate-800">
+<th class="p-2.5 font-semibold">Rank</th>
+<th class="p-2.5 font-semibold">Member Name</th>
+<th class="p-2.5 font-semibold">Appreciation Points</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-slate-800/60">
+<tr class="hover:bg-slate-900/40">
+<td class="p-2.5 font-medium text-sky-400">#1</td>
+<td class="p-2.5 font-medium text-slate-200">Aarav Sharma (SRCC Chapter Lead)</td>
+<td class="p-2.5 text-emerald-400 font-semibold">380 pts</td>
+</tr>
+<tr class="hover:bg-slate-900/40">
+<td class="p-2.5 font-medium text-sky-400">#2</td>
+<td class="p-2.5 font-medium text-slate-200">Priya Sundaram (Fluency Coach)</td>
+<td class="p-2.5 text-emerald-400 font-semibold">345 pts</td>
+</tr>
+<tr class="hover:bg-slate-900/40">
+<td class="p-2.5 font-medium text-sky-400">#3</td>
+<td class="p-2.5 font-medium text-slate-200">Devansh Patel (Bangalore Circle Lead)</td>
+<td class="p-2.5 text-emerald-400 font-semibold">310 pts</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Recognition & Appreciation Logs Bin -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<h4 class="text-xs font-semibold text-slate-200">📜 Recognition &amp; Appreciation Logs Bin</h4>
+<span class="rounded bg-slate-800 border border-slate-700 px-2 py-0.5 text-[10px] text-slate-400">0 Citations</span>
+</div>
+<p class="text-xs text-slate-400">
+              Live public ledger of verified appreciation citations and earned contribution milestones across the community.
+            </p>
+<div class="rounded bg-slate-900/60 border border-slate-800/60 p-3 text-center text-slate-500 text-xs">
+              No citations recorded in current session buffer. Verified awards reflect continuously.
+            </div>
+</div>
+<!-- Confidentiality Notice -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-3 flex items-center gap-2">
+<span class="text-base">🔒</span>
+<p class="text-xs text-slate-400">
+<strong>Confidentiality Notice:</strong> Individual accountability audit records (system demerits) are strictly confidential and visible only to respective members inside their personal profile.
+            </p>
+</div>
+</div>
+</div>
+<!-- TAB 3: Tasks & Peer Reviews -->
+<div class="portal-tab-content hidden flex-col gap-6" id="tab-tasks">
+<div class="rounded-xl bg-slate-900/60 border border-slate-800 p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
+<!-- Available Appreciation Tasks -->
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1">
+<h3 class="text-sm font-semibold text-slate-100">🚀 Available Appreciation Tasks</h3>
+<p class="text-xs text-slate-400">Select tasks to earn appreciation points. Once claimed, the task is marked green on your portal!</p>
+</div>
+<div class="flex flex-col gap-2.5">
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-3 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-slate-200">Lead 1 Impromptu Session</span>
+<span class="text-[10px] text-emerald-400 font-semibold">+25 Appreciation Points</span>
+</div>
+<button class="rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-200 transition-all" type="button">Claim Task</button>
+</div>
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-3 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-slate-200">Organize Weekly Casing Outline</span>
+<span class="text-[10px] text-emerald-400 font-semibold">+30 Appreciation Points</span>
+</div>
+<button class="rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-200 transition-all" type="button">Claim Task</button>
+</div>
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-3 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-xs font-medium text-slate-200">Coordinate Weekend Wellness Circle</span>
+<span class="text-[10px] text-emerald-400 font-semibold">+20 Appreciation Points</span>
+</div>
+<button class="rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 px-2.5 py-1 text-xs font-medium text-slate-200 transition-all" type="button">Claim Task</button>
+</div>
+</div>
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-3">
+<h4 class="text-xs font-medium text-slate-200">📋 Your Claimed Tasks &amp; Status</h4>
+<p class="text-[11px] text-slate-400">Review tasks you applied for and teammate collaboration status.</p>
+<div class="mt-2 rounded bg-slate-900/60 border border-slate-800/60 p-2.5 text-slate-500 text-xs text-center">
+                0 Active claimed tasks in current term.
+              </div>
+</div>
+</div>
+<!-- Rate a Teammate -->
+<div class="flex flex-col gap-4">
+<div class="flex flex-col gap-1">
+<h3 class="text-sm font-semibold text-slate-100">⭐ Rate a Teammate</h3>
+<p class="text-xs text-slate-400">Confidential peer review. Only the Master Admin can see this feedback.</p>
+</div>
+<form class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-2.5" onsubmit="event.preventDefault(); document.getElementById('peer-review-success').classList.remove('hidden');">
+<div class="flex flex-col gap-1">
+<label class="text-[11px] text-slate-300">Select Committee Member *</label>
+<select class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none focus:border-slate-700">
+<option>Select Member...</option>
+<option>Aarav Sharma (SRCC Chapter)</option>
+<option>Priya Sundaram (Fluency Chapter)</option>
+<option>Devansh Patel (Bangalore Circle)</option>
+</select>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-[11px] text-slate-300">Project / Initiative Worked Together On *</label>
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none focus:border-slate-700" placeholder="e.g. Immersion Delhi Sprints" type="text"/>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-[11px] text-slate-300">Star Rating (out of 5) *</label>
+<div class="flex items-center gap-1 text-amber-400 text-sm">
+<span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+<span class="text-xs text-slate-400 ml-2">5/5 - Outstanding Leadership</span>
+</div>
+</div>
+<div class="flex flex-col gap-1">
+<label class="text-[11px] text-slate-300">Feedback &amp; Description (Mandatory) *</label>
+<textarea class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none focus:border-slate-700" placeholder="Describe their accountability, communication, and contribution..." rows="2"></textarea>
+</div>
+<button class="rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3.5 py-2 text-xs font-medium text-slate-200 hover:text-white transition-all" type="submit">Submit Confidential Peer Review</button>
+<div class="hidden rounded bg-emerald-500/10 border border-emerald-500/20 p-2 text-center text-xs text-emerald-400 font-medium" id="peer-review-success">
+                ✓ Peer review submitted to Master Admin!
+              </div>
+</form>
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-3">
+<h4 class="text-xs font-medium text-slate-200">📜 Your Submitted Reviews</h4>
+<p class="text-[11px] text-slate-400">Keep track of teammates you have rated this term.</p>
+<div class="mt-2 rounded bg-slate-900/60 border border-slate-800/60 p-2.5 text-slate-500 text-xs text-center">
+                0 Reviews submitted in this term window.
+              </div>
+</div>
+</div>
+</div>
+</div>
+<!-- TAB 4: Master Admin Console Preview -->
+<div class="portal-tab-content hidden flex-col gap-6" id="tab-admin">
+<div class="rounded-xl bg-slate-900/60 border border-slate-800 p-6 sm:p-8 flex flex-col gap-6">
+<div class="flex flex-wrap items-center justify-between gap-3">
+<div class="flex items-center gap-2">
+<span class="text-xl">🛡️</span>
+<h3 class="text-base font-semibold text-slate-100">Master Admin Console</h3>
+<span class="rounded bg-slate-800 border border-slate-700 px-2 py-0.5 text-[10px] text-slate-300 font-medium">👑 Session Active</span>
+</div>
+<div class="flex items-center gap-2">
+<button class="rounded bg-slate-800 border border-slate-700 px-2.5 py-1 text-xs text-slate-300 hover:text-white" type="button">⛶ Fullscreen</button>
+<button class="rounded bg-slate-800 border border-slate-700 px-2.5 py-1 text-xs text-slate-300 hover:text-white" type="button">👀 Browse Site</button>
+<button class="rounded bg-slate-900 border border-slate-800 px-2.5 py-1 text-xs text-slate-400 hover:text-slate-200" type="button">🚪 Log Out</button>
+</div>
+</div>
+<p class="text-xs text-slate-400">
+            Manage appreciation points, core committee directory, tenures, competitions, and security settings.
+          </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Add Team Member -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-2">
+<h4 class="text-xs font-semibold text-slate-200">➕ Add Team Member</h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Member Name" type="text"/>
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Initial Appreciation Points" type="number"/>
+</div>
+<button class="rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-200 hover:text-white mt-1" type="button">Add to Leaderboard</button>
+</div>
+<!-- Award Appreciation Points & Citation -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-2">
+<h4 class="text-xs font-semibold text-slate-200">🌟 Award Appreciation Points &amp; Citation</h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Candidate / Member" type="text"/>
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Points to Credit (e.g. 10, 25)" type="number"/>
+</div>
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Official Citation / Reason for Recognition *" type="text"/>
+<button class="rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-200 hover:text-white mt-1" type="button">🌟 Award Appreciation Points</button>
+</div>
+<!-- Assign System Demerit Points -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-2">
+<h4 class="text-xs font-semibold text-rose-400">⚠️ Assign System Demerit Points (Negative Points)</h4>
+<p class="text-[11px] text-slate-400">Issue negative points. Tracked independently, does not deduct appreciation directly.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Select Members" type="text"/>
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Demerit Points (e.g. -1, -2, -6)" type="number"/>
+</div>
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="System Notice Reason / Cause / Infraction *" type="text"/>
+<button class="rounded bg-rose-600/80 hover:bg-rose-600 border border-rose-600 px-3 py-1.5 text-xs font-medium text-white mt-1" type="button">⚡ Issue System Demerit to Selected Members</button>
+</div>
+<!-- Issue Official Member Warning -->
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-2">
+<h4 class="text-xs font-semibold text-amber-400">⚠️ Issue Official Member Warning</h4>
+<p class="text-[11px] text-slate-400">Dispatched directly in advisory alert card without altering points.</p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Select Members" type="text"/>
+<select class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none">
+<option>⚙️ Operational Advisory</option>
+<option>⏰ Meeting Attendance &amp; Punctuality Warning</option>
+<option>⏳ Task Delay &amp; Deadline Advisory</option>
+<option>💬 Communication &amp; Team Sync Advisory</option>
+<option>📋 Conduct &amp; Procedural Notice</option>
+<option>🚨 Formal Performance Notice</option>
+</select>
+</div>
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Warning Notice Message / Cause *" type="text"/>
+<button class="rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 text-xs font-medium text-amber-300 mt-1" type="button">⚠️ Issue Official Warning to Selected Members</button>
+</div>
+</div>
+<!-- Passcode & Cloud Sync -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col gap-2">
+<h4 class="text-xs font-semibold text-slate-200">🔑 Update System Access Passcodes</h4>
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Team Password (for Leaderboard)" type="password"/>
+<input class="rounded bg-slate-900 border border-slate-800 p-2 text-xs text-slate-200 focus:outline-none" placeholder="Secret Admin Master Password" type="password"/>
+<button class="rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-200 mt-1" type="button">Save Passcodes</button>
+</div>
+<div class="rounded-lg bg-slate-950/70 border border-slate-800 p-4 flex flex-col justify-between">
+<div class="flex flex-col gap-1.5">
+<div class="flex items-center justify-between">
+<h4 class="text-xs font-semibold text-slate-200">☁️ Live Cloud Sync</h4>
+<span class="rounded bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 text-[10px] text-emerald-400 font-medium">Instant Live</span>
+</div>
+<p class="text-xs text-slate-400">Saves all changes directly to your live Firebase Cloud database. Updates www.interactup.in instantly for every user worldwide.</p>
+</div>
+<div class="flex items-center gap-2 mt-3">
+<button class="rounded bg-sky-500 hover:bg-sky-400 px-3.5 py-1.5 text-xs font-semibold text-slate-950 transition-all" type="button">☁️ Save &amp; Update Live Site</button>
+<button class="rounded bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 text-xs text-slate-300 hover:text-white" type="button">📋 Copy Backup Export Code</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- MODAL 1: Request Official Offer Letter -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-space-md backdrop-blur-sm" id="modal-offer-letter">
+<div class="w-full max-w-lg rounded-xl bg-slate-900 border border-slate-800 p-6 shadow-2xl flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="text-xl">📄</span>
+<h3 class="text-base font-semibold text-slate-100">Request Official Offer Letter</h3>
+</div>
+<button class="text-slate-400 hover:text-white" id="btn-close-offer-modal" type="button"><span class="material-symbols-outlined text-[20px]">close</span></button>
+</div>
+<p class="text-xs text-slate-400 leading-relaxed">
+        Enter your official email address below. Your request will reflect directly in the <strong>Admin Executive Console</strong>, and our office will dispatch your official tenure offer letter promptly.
+      </p>
+<form class="flex flex-col gap-3" onsubmit="event.preventDefault(); document.getElementById('offer-modal-success').classList.remove('hidden');">
+<div class="flex flex-col gap-1">
+<label class="text-[11px] text-slate-300">Your Official Email Address *</label>
+<input class="rounded-lg bg-slate-950 border border-slate-800 p-2.5 text-xs text-slate-200 focus:outline-none focus:border-slate-700" placeholder="builder@university.edu" required="" type="email"/>
+</div>
+<button class="rounded-md bg-sky-500 hover:bg-sky-400 px-4 py-2 text-xs font-semibold text-slate-950 transition-all" type="submit">📨 Submit Request to Admin Portal</button>
+</form>
+<div class="hidden rounded-lg bg-emerald-500/10 border border-emerald-500/20 p-2.5 text-center text-xs text-emerald-400 font-medium" id="offer-modal-success">
+        ✓ Request logged! Dispatched to Admin Portal.
+      </div>
+</div>
+</div>
+<!-- MODAL 2: Confirm Volunteering Inquiry -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-space-md backdrop-blur-sm" id="modal-vol-inquiry">
+<div class="w-full max-w-md rounded-xl bg-slate-900 border border-slate-800 p-6 shadow-2xl flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="text-xl">🤝</span>
+<h3 class="text-base font-semibold text-slate-100">Confirm Volunteering Inquiry</h3>
+</div>
+<button class="text-slate-400 hover:text-white" id="btn-close-vol-modal" type="button"><span class="material-symbols-outlined text-[20px]">close</span></button>
+</div>
+<p class="text-xs text-slate-400 leading-relaxed">
+        Are you sure you want to proceed to WhatsApp (<strong>+91 83838 48516</strong>) to apply for volunteering with the NGO and joining the National Core Committee?
+      </p>
+<div class="rounded-lg bg-slate-950 border border-slate-800 p-3 flex flex-col gap-1">
+<span class="text-[10px] text-slate-500 uppercase font-semibold">Pre-filled WhatsApp Message:</span>
+<p class="text-xs text-slate-300 italic">
+          "I want to volunteer for the NGO, please let me know if there is any space and also let me know Round 1 of selection process."
+        </p>
+</div>
+<div class="flex items-center justify-end gap-2 pt-2">
+<button class="rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3 py-1.5 text-xs text-slate-300 hover:text-white" id="btn-cancel-vol-modal" type="button">Cancel</button>
+<a class="rounded-md bg-sky-500 hover:bg-sky-400 px-3.5 py-1.5 text-xs font-semibold text-slate-950 transition-all" href="https://wa.me/918383848516?text=I%20want%20to%20volunteer%20for%20the%20NGO,%20please%20let%20me%20know%20if%20there%20is%20any%20space%20and%20also%20let%20me%20know%20Round%201%20of%20selection%20process." rel="noopener noreferrer" target="_blank">
+          Yes, Proceed to WhatsApp →
+        </a>
+</div>
+</div>
+</div>
+<!-- CLIENT-SIDE INTERACTIVITY SCRIPT -->
+<script>
+    (function() {
+      // 1. 30s Speaker Booth Interactive Simulation
+      const boothBtn = document.getElementById('btn-start-booth');
+      const resetBoothBtn = document.getElementById('btn-reset-booth');
+      const boothTopic = document.getElementById('booth-topic-text');
+      const heroTopic = document.getElementById('hero-topic-display');
+      const boothTranscript = document.getElementById('booth-transcript');
+      const boothTimer = document.getElementById('booth-timer');
+      const diagFluency = document.getElementById('diag-fluency');
+      const diagRelevance = document.getElementById('diag-relevance');
+      const diagPace = document.getElementById('diag-pace');
+      const diagFiller = document.getElementById('diag-filler');
+      const diagCaptured = document.getElementById('diag-captured');
+
+      const topics = [
+        "Why failure in college is the highest ROI asset",
+        "Should Gen-Z prioritize speed over pedigree in tech careers?",
+        "How public speaking fear is actually misplaced adrenaline",
+        "Is campus networking overrated without shipping real projects?",
+        "The impact of midnight hackathons on founder resilience"
+      ];
+
+      let boothCountdown = null;
+      let timeLeft = 30;
+
+      if (boothBtn) {
+        boothBtn.addEventListener('click', function() {
+          clearInterval(boothCountdown);
+          timeLeft = 30;
+          const chosenTopic = topics[Math.floor(Math.random() * topics.length)];
+          boothTopic.innerText = chosenTopic;
+          if (heroTopic) heroTopic.innerText = chosenTopic;
+          boothTranscript.innerText = "Analyzing audio... 'I firmly believe that embracing friction early unlocks radical clarity...'";
+          boothBtn.innerText = "🎙️ Speaking...";
+
+          boothCountdown = setInterval(function() {
+            timeLeft--;
+            boothTimer.innerText = timeLeft + 's';
+            if (timeLeft <= 0) {
+              clearInterval(boothCountdown);
+              boothTimer.innerText = '0s';
+              boothBtn.innerText = "Start 30s Challenge";
+              boothTranscript.innerText = "Speech completed! Generating instant confidence metrics...";
+              diagFluency.innerText = "96/100";
+              diagRelevance.innerText = "Exceptional";
+              diagPace.innerText = "146 WPM";
+              diagFiller.innerText = "0";
+              diagCaptured.innerText = '"' + chosenTopic + ' — Delivered smoothly with zero hesitation and sharp structured vocal cadence."';
+            }
+          }, 1000);
+        });
+      }
+
+      if (resetBoothBtn) {
+        resetBoothBtn.addEventListener('click', function() {
+          clearInterval(boothCountdown);
+          timeLeft = 30;
+          boothTimer.innerText = '30s';
+          boothTopic.innerText = 'Click "Start Recording" to generate challenge topic...';
+          boothTranscript.innerText = 'Listening for your speech... Start talking on your topic!';
+          if (boothBtn) boothBtn.innerText = "Start 30s Challenge";
+          diagFluency.innerText = "92/100";
+          diagRelevance.innerText = "High";
+          diagPace.innerText = "142 WPM";
+          diagFiller.innerText = "1";
+          diagCaptured.innerText = "Ready to evaluate your impromptu delivery.";
+        });
+      }
+
+      // 2. Streak Rewards Ladder Simulator
+      const winBtn = document.getElementById('btn-win-match');
+      const loseBtn = document.getElementById('btn-lose-match');
+      const resetStreakBtn = document.getElementById('btn-reset-streak');
+      const streakCount = document.getElementById('streak-count-text');
+      const streakLevel = document.getElementById('streak-level-text');
+      const streakStatus = document.getElementById('streak-status-text');
+      const streakCert = document.getElementById('streak-cert-text');
+      const streakFeed = document.getElementById('streak-feed-log');
+
+      let currentStreak = 0;
+
+      function updateStreakUI(message) {
+        streakCount.innerText = currentStreak;
+        if (currentStreak < 3) {
+          streakLevel.innerText = "Newcomer";
+          streakCert.innerText = (3 - currentStreak) + " Wins Needed";
+        } else if (currentStreak < 7) {
+          streakLevel.innerText = "Novice (Bronze)";
+          streakCert.innerText = (7 - currentStreak) + " Wins to Silver";
+          document.getElementById('milestone-1').classList.remove('opacity-50');
+        } else if (currentStreak < 12) {
+          streakLevel.innerText = "Adept (Silver)";
+          streakCert.innerText = (12 - currentStreak) + " Wins to Gold";
+          document.getElementById('milestone-2').classList.remove('opacity-50');
+        } else if (currentStreak < 20) {
+          streakLevel.innerText = "Master (Gold)";
+          streakCert.innerText = (20 - currentStreak) + " Wins to Sovereign";
+          document.getElementById('milestone-3').classList.remove('opacity-50');
+        } else {
+          streakLevel.innerText = "Sovereign Fellow";
+          streakCert.innerText = "Max Level Verified!";
+          document.getElementById('milestone-4').classList.remove('opacity-50');
+        }
+        if (message) streakFeed.innerText = message;
+      }
+
+      if (winBtn) {
+        winBtn.addEventListener('click', function() {
+          currentStreak++;
+          streakStatus.innerText = "Active Journey";
+          updateStreakUI("Victory logged in impromptu fluency showcase! Win streak increased to " + currentStreak + ". Progression intact.");
+        });
+      }
+
+      if (loseBtn) {
+        loseBtn.addEventListener('click', function() {
+          streakStatus.innerText = "Paused (Saved)";
+          updateStreakUI("Showcase lost. Rule applied: Pauses on Loss! Your streak of " + currentStreak + " is preserved. Resume anytime!");
+        });
+      }
+
+      if (resetStreakBtn) {
+        resetStreakBtn.addEventListener('click', function() {
+          currentStreak = 0;
+          streakStatus.innerText = "Active Journey";
+          updateStreakUI("Streak reset to 0. Welcome to the InteractUp Streak Simulator! Win or lose matches to view progress.");
+        });
+      }
+
+      // 3. LinkedIn Portfolio Post Builder
+      const genPostBtn = document.getElementById('btn-generate-post');
+      const accomplishmentSelect = document.getElementById('select-accomplishment');
+      const winInput = document.getElementById('input-win-desc');
+      const previewText = document.getElementById('linkedin-preview-text');
+      const copyPostBtn = document.getElementById('btn-copy-post');
+      const copyAlert = document.getElementById('copy-alert');
+
+      if (genPostBtn) {
+        genPostBtn.addEventListener('click', function() {
+          const acc = accomplishmentSelect.value;
+          const win = winInput.value || "Stepped into the arena and delivered a high-stakes impromptu speech.";
+          const copy = "🚀 Growth is a non-negotiable metric.\n\n" +
+            "This week at InteractUp Community, I completed: " + acc + ".\n\n" +
+            "My key takeaway: " + win + "\n\n" +
+            "Stage anxiety doesn't disappear through passive reading; it dissolves through consistent, high-contrast peer practice.\n\n" +
+            "#InteractUp #PublicSpeaking #Leadership #GenZBuilders #Upskilling";
+          previewText.innerText = copy;
+        });
+      }
+
+      if (copyPostBtn) {
+        copyPostBtn.addEventListener('click', function() {
+          navigator.clipboard.writeText(previewText.innerText).then(function() {
+            copyAlert.classList.remove('hidden');
+            setTimeout(function() { copyAlert.classList.add('hidden'); }, 3000);
+          }).catch(function() {
+            copyAlert.classList.remove('hidden');
+            copyAlert.innerText = "Post copied!";
+          });
+        });
+      }
+
+      // 4. Circle Matchmaker Wizard
+      const restartQuizBtn = document.getElementById('btn-restart-quiz');
+      const matchPrimaryTitle = document.getElementById('match-primary-title');
+      const matchPrimaryDesc = document.getElementById('match-primary-desc');
+
+      if (restartQuizBtn) {
+        restartQuizBtn.addEventListener('click', function() {
+          document.querySelector('input[name="q1"]').checked = true;
+          document.querySelector('input[name="q2"]').checked = true;
+          document.querySelector('input[name="q3"]').checked = true;
+          matchPrimaryTitle.innerText = "Impromptu Fluency Arena";
+          matchPrimaryDesc.innerText = "Weekly live batched debate battles designed to eliminate stage anxiety in college students.";
+        });
+      }
+
+      const q2Inputs = document.querySelectorAll('input[name="q2"]');
+      q2Inputs.forEach(function(radio) {
+        radio.addEventListener('change', function(e) {
+          if (e.target.value.includes("Impromptu")) {
+            matchPrimaryTitle.innerText = "Impromptu Fluency Arena";
+            matchPrimaryDesc.innerText = "Weekly live batched debate battles designed to eliminate stage anxiety in college students.";
+          } else if (e.target.value.includes("Branding")) {
+            matchPrimaryTitle.innerText = "Viral Portfolio & Personal Brand Lab";
+            matchPrimaryDesc.innerText = "Convert casing solutions and public debate trophies into verified LinkedIn thought-leadership.";
+          } else if (e.target.value.includes("Wellness")) {
+            matchPrimaryTitle.innerText = "Connect Circle & Support Sanctuaries";
+            matchPrimaryDesc.innerText = "Curated late-night circles where zero-ego peers connect authentically as lifetime confidants.";
+          } else if (e.target.value.includes("Casing")) {
+            matchPrimaryTitle.innerText = "Mind Nutrients: Corporate Casing Cell";
+            matchPrimaryDesc.innerText = "10-minute micro-teaching batches dissecting consulting, finance, and valuation frameworks.";
+          } else {
+            matchPrimaryTitle.innerText = "Builders Launchpad & Venture Arena";
+            matchPrimaryDesc.innerText = "MVP testing and co-founder matchmaking for ambitious student founders seeking operational peers.";
+          }
+        });
+      });
+
+      // 5. Governance Tab Switching
+      const tabBtns = document.querySelectorAll('.portal-tab-btn');
+      const tabContents = document.querySelectorAll('.portal-tab-content');
+
+      tabBtns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          tabBtns.forEach(function(b) {
+            b.classList.remove('bg-slate-800', 'text-slate-100', 'border', 'border-slate-700');
+            b.classList.add('text-slate-400');
+          });
+          btn.classList.add('bg-slate-800', 'text-slate-100', 'border', 'border-slate-700');
+          btn.classList.remove('text-slate-400');
+
+          const target = btn.getAttribute('data-target');
+          tabContents.forEach(function(content) {
+            if (content.id === target) {
+              content.classList.remove('hidden');
+              content.classList.add('flex');
+            } else {
+              content.classList.add('hidden');
+              content.classList.remove('flex');
+            }
+          });
+        });
+      });
+
+      // 6. Modals
+      const offerModal = document.getElementById('modal-offer-letter');
+      const openOfferBtn = document.getElementById('btn-open-offer-modal');
+      const closeOfferBtn = document.getElementById('btn-close-offer-modal');
+
+      if (openOfferBtn && offerModal) {
+        openOfferBtn.addEventListener('click', function() {
+          offerModal.classList.remove('hidden');
+          offerModal.classList.add('flex');
+        });
+      }
+      if (closeOfferBtn && offerModal) {
+        closeOfferBtn.addEventListener('click', function() {
+          offerModal.classList.add('hidden');
+          offerModal.classList.remove('flex');
+        });
+      }
+
+      const volModal = document.getElementById('modal-vol-inquiry');
+      const openVolBtn = document.getElementById('btn-open-vol-modal');
+      const closeVolBtn = document.getElementById('btn-close-vol-modal');
+      const cancelVolBtn = document.getElementById('btn-cancel-vol-modal');
+
+      if (openVolBtn && volModal) {
+        openVolBtn.addEventListener('click', function() {
+          volModal.classList.remove('hidden');
+          volModal.classList.add('flex');
+        });
+      }
+      if (closeVolBtn && volModal) {
+        closeVolBtn.addEventListener('click', function() {
+          volModal.classList.add('hidden');
+          volModal.classList.remove('flex');
+        });
+      }
+      if (cancelVolBtn && volModal) {
+        cancelVolBtn.addEventListener('click', function() {
+          volModal.classList.add('hidden');
+          volModal.classList.remove('flex');
+        });
+      }
+    })();
+  </script>
+</div></main><footer class="w-full bg-[#070a12] border-t border-slate-800/80 mt-auto"><div class="w-full px-margin py-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-10"><div class="lg:col-span-2 flex flex-col gap-3"><div class="flex items-center gap-2.5"><div class="w-7 h-7 rounded-md bg-slate-800 border border-slate-700 flex items-center justify-center text-sky-400"><span class="material-symbols-outlined text-[16px]">hub</span></div><span class="text-sm font-semibold tracking-wider text-white">INTERACTUP</span></div><p class="text-xs text-slate-400 leading-relaxed max-w-sm">Focused ecosystem engineered for student creators, engineers, and digital innovators across global campuses.</p><div class="flex items-center gap-2 mt-1"><span class="material-symbols-outlined text-slate-400 text-[18px]">call</span><span class="text-xs text-slate-400">Official Hotline:</span><a class="text-xs text-slate-300 hover:text-white transition-colors" href="tel:+918383848516">+91 83838 48516</a></div></div><div class="flex flex-col gap-2"><span class="text-[11px] uppercase tracking-wider text-slate-300 font-semibold mb-1">Initiatives</span><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="speaker-booth" href="#">30s Speaker Booth</a><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="streak-arena" href="#">Streak Arena</a><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="university-immersion" href="#">University Immersion</a><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="startup-launchpad" href="#">Startup Launchpad</a></div><div class="flex flex-col gap-2"><span class="text-[11px] uppercase tracking-wider text-slate-300 font-semibold mb-1">Governance</span><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="demerit-policy-and-matrix" href="#">Demerit Policy &amp; Matrix</a><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="team-leaderboard" href="#">Team Leaderboard</a><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="career-vault" href="#">Career Vault</a><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="admin-console" href="#">Admin Console</a></div><div class="flex flex-col gap-2"><span class="text-[11px] uppercase tracking-wider text-slate-300 font-semibold mb-1">Connect</span><a class="text-xs text-sky-400 hover:text-sky-300 transition-colors flex items-center gap-1" href="https://chat.whatsapp.com/HrgxdxPQEn9DAlp4PFH6d0" rel="noopener noreferrer" target="_blank"><span class="material-symbols-outlined text-[15px]">chat</span>WhatsApp Circle</a><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="announcements" href="#">Community Bulletins</a><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="legal-and-conduct" href="#">Student Code of Conduct</a><a class="text-xs text-slate-400 hover:text-white transition-colors" data-path="privacy-notice" href="#">Privacy &amp; Policy</a></div></div><div class="pt-6 border-t border-slate-800/60 flex flex-col md:flex-row items-center justify-between gap-4"><p class="text-xs text-slate-500 text-center md:text-left">© 2026 InteractUp Community. All rights reserved. Created for students and builders.</p><div class="flex items-center gap-4"><span class="text-[11px] text-slate-500 uppercase tracking-wider">Demerit System v2.4</span><span class="text-[11px] text-emerald-400/80 uppercase tracking-wider">● Nodes Stable</span></div></div></div></footer></body></html>
