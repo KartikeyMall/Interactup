@@ -101,9 +101,9 @@ $env:NODE_ENV = "production"
 npm start
 ```
 
-In local Express production mode, the server serves the files in `dist/` and handles `/api/chat`. On Vercel, `vercel.json` configures the Vite build and `api/chat.ts` serves the chat endpoint. The Express server binds to `0.0.0.0` and uses port `3000` unless `PORT` is set. `npm run preview` serves only the built client through Vite; it does not start the Express API, so the chat endpoint is unavailable in that preview.
+In production mode, Express serves the files in `dist/` and handles `/api/chat`. The server binds to `0.0.0.0` and uses port `3000` unless `PORT` is set. `npm run preview` serves only the built client through Vite; it does not start the Express API, so the chat endpoint is unavailable in that preview.
 
-The Vercel project is deployed through the CLI and is not connected to a Git-based deployment workflow. Configure `GEMINI_API_KEY` as a Production secret in Vercel; do not commit secrets. The comments in `.env.example` describe Google AI Studio’s runtime injection of `GEMINI_API_KEY` and `APP_URL`; the current application source does not read `APP_URL` directly.
+The repository does not include a deployment workflow or provider-specific hosting configuration. The comments in `.env.example` describe Google AI Studio’s runtime injection of `GEMINI_API_KEY` and `APP_URL`; configure secrets through the chosen hosting platform rather than committing them.
 
 ## Project structure
 
