@@ -137,10 +137,10 @@ export const Footer: React.FC<FooterProps> = ({
             </a>
             <button
               type="button"
-              onClick={() => onNavigateSection('announcements-section')}
+              onClick={() => onNavigateSection('gallery-section')}
               className="group text-left text-xs text-slate-400 hover:text-white transition-colors inline-flex items-center gap-1"
             >
-              <span>Community Bulletins</span>
+              <span>Past community sessions</span>
               <ArrowRight className="w-3 h-3 arrow-glide opacity-0 group-hover:opacity-100 text-sky-400 transition-opacity" aria-hidden="true" />
             </button>
             <button
