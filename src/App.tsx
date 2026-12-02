@@ -41,7 +41,6 @@ interface PersistedState {
   tasks: AppreciationTask[];
   reviews: PeerReview[];
   offerRequests: OfferLetterRequest[];
-  remainingFluencySlots: number;
   teamPasscode: string;
   adminPasscode: string;
 }
@@ -54,7 +53,6 @@ const DEFAULT_PERSISTED: PersistedState = {
   tasks: INITIAL_TASKS,
   reviews: [],
   offerRequests: [],
-  remainingFluencySlots: 2,
   teamPasscode: 'team2026',
   adminPasscode: 'admin2026',
 };
@@ -72,8 +70,6 @@ function loadInitialPersisted(): PersistedState {
       tasks: parsed.tasks ?? INITIAL_TASKS,
       reviews: parsed.reviews ?? [],
       offerRequests: parsed.offerRequests ?? [],
-      remainingFluencySlots:
-        typeof parsed.remainingFluencySlots === 'number' ? parsed.remainingFluencySlots : 2,
       teamPasscode: parsed.teamPasscode || 'team2026',
       adminPasscode: parsed.adminPasscode || 'admin2026',
     };
@@ -149,7 +145,6 @@ export default function App() {
   const [modals, setModals] = useState<ModalState>({
     offerLetter: false,
     volInquiry: false,
-    slotBooking: false,
     immersionPage: false,
     teamLogin: false,
     certificatePreview: null,
@@ -427,7 +422,6 @@ export default function App() {
     setModals({
       offerLetter: false,
       volInquiry: false,
-      slotBooking: false,
       immersionPage: false,
       teamLogin: false,
       certificatePreview: null,
@@ -578,13 +572,6 @@ export default function App() {
     }));
   };
 
-  const handleBookFluencySlot = (_name: string, _email: string, _daySlot: string) => {
-    setPersisted((prev) => ({
-      ...prev,
-      remainingFluencySlots: Math.max(0, prev.remainingFluencySlots - 1),
-    }));
-  };
-
   const handleLogin = (passcode: string) => {
     if (passcode === persisted.adminPasscode) {
       setSessionRole('admin');
@@ -609,7 +596,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#070a12] text-slate-200">
+    <div className="min-h-screen w-full min-w-0 max-w-screen flex flex-col bg-[#070a12] text-slate-200">
       <Navbar
         onNavigateSection={handleNavigateSection}
         onOpenTeamLogin={() => setModals((m) => ({ ...m, teamLogin: true }))}
@@ -620,7 +607,7 @@ export default function App() {
         onToggleSound={handleToggleSound}
       />
 
-      <main className="w-full pt-16 flex-1">
+      <main className="w-full min-w-0 max-w-screen pt-16 flex-1">
         <HeroSection
           diagnostic={diagnostic}
           onScrollTo={handleNavigateSection}
@@ -629,9 +616,7 @@ export default function App() {
           onCycleTopic={handleCycleTopic}
         />
 
-        <PillarsSection
-          onOpenImmersion={() => setModals((m) => ({ ...m, immersionPage: true }))}
-        />
+        <PillarsSection />
 
         <UpskillToolsSection
           activeTab={activeStudioTab}
@@ -647,8 +632,6 @@ export default function App() {
         />
 
         <GalleryAndAnnouncements
-          remainingFluencySlots={persisted.remainingFluencySlots}
-          onOpenSlotBooking={() => setModals((m) => ({ ...m, slotBooking: true }))}
           onSelectGalleryItem={(item) => setModals((m) => ({ ...m, galleryItem: item }))}
         />
 
@@ -697,7 +680,6 @@ export default function App() {
         modals={modals}
         onCloseAll={closeAllModals}
         onSubmitOfferLetter={handleSubmitOfferLetter}
-        onBookFluencySlot={handleBookFluencySlot}
         onLogin={handleLogin}
         onLogout={handleLogout}
         sessionRole={sessionRole}

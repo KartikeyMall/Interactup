@@ -270,12 +270,12 @@ export const GovernancePortal: React.FC<GovernancePortalProps> = ({
               className="group interactive-btn inline-flex items-center gap-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-4 py-2 text-xs font-medium text-slate-200 hover:text-white self-start sm:self-auto"
             >
               <Shield className="w-3.5 h-3.5 text-sky-400" aria-hidden="true" />
-              <span>Open Governance Portal</span>
+              <span>Community standards</span>
               <ArrowRight className="w-3.5 h-3.5 arrow-glide text-sky-400" aria-hidden="true" />
             </button>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-4xl">
             {/* Snapshot Card 1: Top Leaderboard */}
             <div className="interactive-card rounded-xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 p-5 flex flex-col justify-between gap-4">
               <div className="flex flex-col gap-2.5">
@@ -344,43 +344,6 @@ export const GovernancePortal: React.FC<GovernancePortalProps> = ({
               </button>
             </div>
 
-            {/* Snapshot Card 3: Accountability Code & Admin Console */}
-            <div className="interactive-card rounded-xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 p-5 flex flex-col justify-between gap-4">
-              <div className="flex flex-col gap-2">
-                <div className="flex items-center justify-between">
-                  <span className="text-[11px] uppercase tracking-wider text-slate-300 font-semibold flex items-center gap-1.5">
-                    <Scale className="w-3.5 h-3.5 text-rose-400" aria-hidden="true" />
-                    <span>Policy &amp; Admin</span>
-                  </span>
-                  <span className="text-[11px] text-slate-400">4-Tier Code</span>
-                </div>
-                <h3 className="text-sm font-semibold text-slate-100">
-                  Demerit Matrix &amp; Admin Console
-                </h3>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  Inspect non-linear accountability tiers, grievance appeal rights, and Master Admin controls.
-                </p>
-              </div>
-              <div className="flex flex-wrap items-center gap-3">
-                <button
-                  type="button"
-                  onClick={() => onOpenDrawer('demerit')}
-                  className="group inline-flex items-center gap-1 text-xs font-medium text-sky-400 hover:text-sky-300"
-                >
-                  <span>Read Policy</span>
-                  <ArrowRight className="w-3.5 h-3.5 arrow-glide" aria-hidden="true" />
-                </button>
-                <span className="text-slate-700" aria-hidden="true">·</span>
-                <button
-                  type="button"
-                  onClick={() => onOpenDrawer('admin')}
-                  className="group inline-flex items-center gap-1 text-xs font-medium text-slate-300 hover:text-white"
-                >
-                  <span>Admin Console</span>
-                  <ArrowRight className="w-3.5 h-3.5 arrow-glide" aria-hidden="true" />
-                </button>
-              </div>
-            </div>
           </div>
         </div>
       </section>

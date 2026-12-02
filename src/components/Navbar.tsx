@@ -76,7 +76,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       label: 'Upskill & Tools',
       items: [
         { label: '30s Speaker Booth', meta: 'Mic Ready', metaTone: 'sky', action: () => onNavigateSection('booth-section') },
-        { label: 'Streak Arena', meta: 'Live', metaTone: 'emerald', action: () => onNavigateSection('streak-section') },
+        { label: 'Streak Arena', meta: 'Practice', metaTone: 'emerald', action: () => onNavigateSection('streak-section') },
         { label: 'LinkedIn Portfolio Builder', meta: 'Builder', action: () => onNavigateSection('portfolio-section') },
         { label: 'Mind Nutrients', meta: 'Curated', action: () => onNavigateSection('mind-nutrients-section') },
       ],
@@ -86,18 +86,18 @@ export const Navbar: React.FC<NavbarProps> = ({
       label: 'Programs & Chapters',
       items: [
         { label: 'University Immersion', meta: 'Campus', action: () => onOpenImmersion() },
-        { label: 'Startup Launchpad', meta: 'Cohort 4', metaTone: 'sky', action: () => onNavigateSection('launchpad-section') },
-        { label: 'Announcements', meta: 'Updates', action: () => onNavigateSection('announcements-section') },
+        { label: 'Startup Launchpad', meta: 'Projects', metaTone: 'sky', action: () => onNavigateSection('launchpad-section') },
+        { label: 'Community Archive', meta: 'Past sessions', action: () => onNavigateSection('gallery-section') },
       ],
     },
     {
       id: 'governance',
-      label: 'Governance & Portal',
+      label: 'Community',
       items: [
-        { label: 'Demerit Policy & Matrix', meta: 'Code', metaTone: 'rose', action: () => onNavigateSection('governance-section', 'demerit') },
+        { label: 'Community Standards', meta: 'Guidelines', action: () => onNavigateSection('governance-section', 'demerit') },
+        { label: 'Team Leaderboard', meta: 'Team', metaTone: 'sky', action: () => onNavigateSection('governance-section', 'leaderboard') },
         { label: 'Career Vault', meta: 'Honors', action: () => onNavigateSection('committee-section') },
-        { label: 'Admin Console', meta: 'Access', action: () => onNavigateSection('governance-section', 'admin') },
-        { label: 'Team Leaderboard', meta: 'Ranked', metaTone: 'sky', action: () => onNavigateSection('governance-section', 'leaderboard') },
+        { label: 'Admin Console', meta: 'Team tools', action: () => onNavigateSection('governance-section', 'admin') },
       ],
     },
   ];
@@ -120,7 +120,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       ref={navRef}
       className="fixed top-0 left-0 right-0 z-50 bg-[#090d16]/90 backdrop-blur-md border-b border-slate-800/80"
     >
-      <div className="h-16 w-full max-w-[1440px] mx-auto px-4 sm:px-8 flex items-center justify-between gap-4 lg:gap-8">
+      <div className="site-header-content h-16 w-full min-w-0 max-w-screen mx-auto px-4 sm:px-8 flex items-center justify-between gap-4 lg:gap-8">
         {/* Zone 1: Brand Wordmark */}
         <a
           href="#hero-section"
@@ -215,7 +215,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </nav>
 
         {/* Zone 3: Actions */}
-        <div className="flex items-center gap-2 shrink-0">
+        <div className="ml-auto flex items-center gap-2 shrink-0">
           <button
             type="button"
             onClick={onToggleSound}
@@ -233,7 +233,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <button
             type="button"
             onClick={onOpenTeamLogin}
-            className="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium text-slate-300 hover:text-white px-2.5 py-2 rounded-md hover:bg-slate-800/60 transition-colors whitespace-nowrap shrink-0 interactive-btn focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+            className="hidden md:inline-flex items-center gap-1.5 text-xs font-medium text-slate-300 hover:text-white px-2.5 py-2 rounded-md hover:bg-slate-800/60 transition-colors whitespace-nowrap shrink-0 interactive-btn focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
           >
             {sessionRole !== 'guest' ? (
               <>
@@ -252,7 +252,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             href={WHATSAPP_OFFICIAL_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="group px-3.5 py-2 rounded-md bg-slate-100 hover:bg-white text-slate-950 font-semibold text-xs tracking-tight transition-colors inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 interactive-btn focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+            className="group hidden md:inline-flex px-3.5 py-2 rounded-md bg-slate-100 hover:bg-white text-slate-950 font-semibold text-xs tracking-tight transition-colors items-center gap-1.5 whitespace-nowrap shrink-0 interactive-btn focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
           >
             <span>Join Official WhatsApp</span>
             <ArrowRight className="w-3.5 h-3.5 arrow-glide" aria-hidden="true" />

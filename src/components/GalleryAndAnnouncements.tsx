@@ -1,11 +1,9 @@
 import React, { useState } from 'react';
-import { Award, Calendar, Users, PlayCircle, ArrowRight, ArrowUpRight } from 'lucide-react';
+import { Calendar, PlayCircle, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { GalleryCategory, GalleryItem } from '../types/interactup';
 import { GALLERY_ITEMS, WHATSAPP_OFFICIAL_URL } from '../data/initialData';
 
 interface GalleryAndAnnouncementsProps {
-  remainingFluencySlots: number;
-  onOpenSlotBooking: () => void;
   onSelectGalleryItem: (item: GalleryItem) => void;
 }
 
@@ -18,8 +16,6 @@ const CATEGORIES: GalleryCategory[] = [
 ];
 
 export const GalleryAndAnnouncements: React.FC<GalleryAndAnnouncementsProps> = ({
-  remainingFluencySlots,
-  onOpenSlotBooking,
   onSelectGalleryItem,
 }) => {
   const [selectedCategory, setSelectedCategory] = useState<GalleryCategory>('All Archive');
@@ -43,10 +39,10 @@ export const GalleryAndAnnouncements: React.FC<GalleryAndAnnouncementsProps> = (
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="flex flex-col gap-1">
               <span className="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">
-                Community Live Archive
+                Community archive
               </span>
               <h2 className="font-display text-2xl font-bold uppercase tracking-tight text-white">
-                LIVE EXPERIENCE GALLERY
+                PAST COMMUNITY SESSIONS
               </h2>
             </div>
 
@@ -104,9 +100,7 @@ export const GalleryAndAnnouncements: React.FC<GalleryAndAnnouncementsProps> = (
                       </div>
                       <h4 className="text-sm font-semibold text-white mt-0.5">{item.title}</h4>
                       <div className="flex items-center gap-2 text-[11px] text-slate-300 mt-1">
-                        <span>{item.date}</span>
-                        <span aria-hidden="true">·</span>
-                        <span>{item.attendees}</span>
+                        <span>Past · {item.date}</span>
                       </div>
                     </div>
                   </>
@@ -133,10 +127,7 @@ export const GalleryAndAnnouncements: React.FC<GalleryAndAnnouncementsProps> = (
                     </div>
                     <div className="flex items-center gap-2 text-[11px] text-slate-400 pt-2 border-t border-slate-800/80">
                       <Calendar className="w-3.5 h-3.5" aria-hidden="true" />
-                      <span>{item.date}</span>
-                      <span aria-hidden="true">·</span>
-                      <Users className="w-3.5 h-3.5" aria-hidden="true" />
-                      <span>{item.attendees}</span>
+                      <span>Past · {item.date}</span>
                     </div>
                   </div>
                 )}
@@ -145,89 +136,24 @@ export const GalleryAndAnnouncements: React.FC<GalleryAndAnnouncementsProps> = (
           </div>
         </div>
 
-        {/* Live Bulletins */}
-        <div id="announcements-section" className="flex flex-col gap-4">
-          <div className="flex items-center justify-between">
-            <h2 className="font-display text-lg font-bold uppercase tracking-tight text-white">
-              LIVE BULLETINS &amp; SLOTS
-            </h2>
-            <span className="text-[11px] uppercase tracking-wider text-slate-400 font-semibold">
-              May 2026
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 rounded-xl bg-slate-900/60 border border-slate-800 px-5 py-4">
+          <div className="flex flex-col gap-1">
+            <span className="text-[11px] uppercase tracking-wider text-sky-400 font-semibold">
+              Current details
             </span>
+            <p className="text-sm text-slate-300">
+              Ask the community directly for current program dates and availability.
+            </p>
           </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            {/* Card 1 */}
-            <div className="interactive-card flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 p-5">
-              <div className="flex flex-col gap-1.5">
-                <span className="text-[11px] text-sky-400 font-semibold uppercase tracking-wider">
-                  {remainingFluencySlots} Slots Left · Mon / Wed
-                </span>
-                <h3 className="text-sm font-semibold text-slate-100">
-                  Mrs. Shukla&apos;s Fluency Chapters
-                </h3>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  4-person capped coaching cohorts for impromptu speaking &amp; cadence diagnostics.
-                </p>
-              </div>
-              <div className="mt-4">
-                <button
-                  type="button"
-                  onClick={onOpenSlotBooking}
-                  disabled={remainingFluencySlots === 0}
-                  className="group interactive-btn inline-flex items-center gap-1.5 rounded-md bg-slate-800 hover:bg-slate-700 disabled:opacity-50 border border-slate-700 px-3.5 py-2 text-xs font-medium text-slate-200 hover:text-white"
-                >
-                  <span>{remainingFluencySlots === 0 ? 'Waitlist Full' : 'Book Slot'}</span>
-                  <ArrowRight className="w-3.5 h-3.5 arrow-glide text-sky-400" aria-hidden="true" />
-                </button>
-              </div>
-            </div>
-
-            {/* Card 2 */}
-            <div className="interactive-card flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 p-5">
-              <div className="flex flex-col gap-1.5">
-                <span className="text-[11px] text-slate-400 font-semibold uppercase tracking-wider">
-                  Offline Mixer · Weekend
-                </span>
-                <h3 className="text-sm font-semibold text-slate-100">
-                  Bangalore Chapter Meetup
-                </h3>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  Zero-ego referrals, live CV clinics &amp; peer support for CA, MBA, and tech builders.
-                </p>
-              </div>
-              <div className="mt-4">
-                <a
-                  href={WHATSAPP_OFFICIAL_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group interactive-btn inline-flex items-center gap-1.5 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3.5 py-2 text-xs font-medium text-slate-200 hover:text-white"
-                >
-                  <span>Request Invite</span>
-                  <ArrowRight className="w-3.5 h-3.5 arrow-glide text-sky-400" aria-hidden="true" />
-                </a>
-              </div>
-            </div>
-
-            {/* Card 3 */}
-            <div className="interactive-card flex flex-col justify-between rounded-xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 p-5">
-              <div className="flex flex-col gap-1.5">
-                <span className="text-[11px] text-emerald-400 font-semibold uppercase tracking-wider">
-                  Community Milestone
-                </span>
-                <h3 className="text-sm font-semibold text-slate-100">
-                  5,000+ Confident Builders
-                </h3>
-                <p className="text-xs text-slate-400 leading-relaxed">
-                  400+ case outlines solved and 300+ students mentored past stage anxiety.
-                </p>
-              </div>
-              <div className="mt-4 flex items-center gap-1.5 text-xs text-emerald-400 font-medium">
-                <Award className="w-4 h-4 shrink-0" aria-hidden="true" />
-                <span>Verified Milestone</span>
-              </div>
-            </div>
-          </div>
+          <a
+            href={WHATSAPP_OFFICIAL_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group interactive-btn inline-flex items-center gap-1.5 self-start sm:self-auto rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-3.5 py-2 text-xs font-medium text-slate-200 hover:text-white"
+          >
+            <span>Ask on WhatsApp</span>
+            <ArrowRight className="w-3.5 h-3.5 arrow-glide text-sky-400" aria-hidden="true" />
+          </a>
         </div>
       </div>
     </section>

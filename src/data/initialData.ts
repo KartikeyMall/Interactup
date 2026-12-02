@@ -71,7 +71,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     summary:
       'Live keynote and impromptu rebuttal session in New Delhi focusing on eliminating stage jitters through structured 30-second framing.',
     date: 'April 2026',
-    attendees: '140+ Student Builders',
     accentColor: 'sky',
   },
   {
@@ -85,7 +84,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     summary:
       'Cross-campus parliamentary and corporate casing face-off featuring rapid-fire Q&A from MBA, CA, and engineering moderators.',
     date: 'May 2026',
-    attendees: '95 Participants',
     accentColor: 'slate',
   },
   {
@@ -99,7 +97,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     summary:
       'Zero-ego cafe circle in Koramangala bringing together CA aspirants, indie engineers, and founders for CV clinics and authentic support.',
     date: 'May 2026',
-    attendees: '48 Chapter Peers',
     accentColor: 'emerald',
   },
   {
@@ -110,7 +107,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     summary:
       'Recorded micro-drills showing how pausing for 1.5 seconds replaces filler words ("um", "like") during high-pressure case interviews.',
     date: 'May 2026',
-    attendees: '1,200+ Community Replays',
     accentColor: 'sky',
   },
   {
@@ -121,7 +117,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     summary:
       'Ten-minute peer-led teardown of SaaS CAC payback and marketplace take-rates with live Excel template walkthroughs.',
     date: 'April 2026',
-    attendees: '64 Cohort Members',
     accentColor: 'emerald',
   },
   {
@@ -132,7 +127,6 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     summary:
       'Best 3-minute rebuttal clips from Quarterfinalists arguing real-world startup hiring vs legacy degree credentials.',
     date: 'March 2026',
-    attendees: '310 Live Viewers',
     accentColor: 'sky',
   },
 ];

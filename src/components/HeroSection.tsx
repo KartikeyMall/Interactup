@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import {
   Compass,
-  MessageSquare,
   Mic,
   Square,
   Zap,
@@ -10,7 +9,6 @@ import {
   Orbit,
 } from 'lucide-react';
 import { SpeechDiagnosticState } from '../types/interactup';
-import { WHATSAPP_OFFICIAL_URL } from '../data/initialData';
 import { SpeechDiagnostic3D } from './SpeechDiagnostic3D';
 import { soundFX } from '../utils/soundEffects';
 
@@ -67,68 +65,51 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
       <div className="pointer-events-none absolute -top-40 -left-20 h-96 w-96 rounded-full bg-sky-950/20 blur-3xl" />
       <div className="pointer-events-none absolute top-1/2 -right-32 h-[480px] w-[480px] rounded-full bg-slate-900/40 blur-3xl" />
 
-      <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 relative z-10">
+      <div className="relative z-10 mx-auto w-full min-w-0 max-w-screen px-4 sm:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Left Column: Copy & Actions */}
-          <div className="lg:col-span-6 xl:col-span-6 flex flex-col gap-4">
+          <div className="hero-copy lg:col-span-6 xl:col-span-6 flex min-w-0 flex-col gap-4">
             <div className="text-xs font-semibold tracking-wider text-sky-400">
-              14+ Active Initiatives · Student Tech &amp; Leadership Ecosystem
+              <span className="block max-w-full break-words">
+                A free community for speaking, wellness &amp; building together
+              </span>
             </div>
 
-            <h1 className="font-display text-3xl sm:text-4xl lg:text-[42px] font-bold text-white tracking-tight leading-[1.14] [text-wrap:balance]">
-              YOU DON&apos;T HAVE TO BE GREAT TO START, BUT YOU HAVE TO START TO BE GREAT.
+            <h1 className="w-full max-w-full break-words font-display text-3xl sm:text-4xl lg:text-[46px] font-bold text-white tracking-tight leading-[1.1] [text-wrap:balance]">
+              Find your voice.<br className="sm:hidden" /> Find your people.
             </h1>
 
-            <p className="text-slate-400 text-sm sm:text-base leading-relaxed max-w-2xl">
-              InteractUp is a structured, professional ecosystem designed for ambitious minds. Conquer stage fear, master public speaking, join wellness support circles, and build lifelong friendships in a 100% free and supportive community.
+            <p className="w-full max-w-full text-slate-400 text-sm sm:text-base leading-relaxed">
+              Practice speaking, find supportive peers, and build ideas together in a welcoming student community.
             </p>
 
-            {/* CTAs */}
-            <div className="flex flex-wrap items-center gap-3 pt-2">
+            {/* Primary action first; keep the speaking tool as a quieter alternative. */}
+            <div className="flex flex-col items-start gap-2 pt-2 sm:flex-row sm:items-center sm:gap-3">
               <button
                 type="button"
                 onClick={() => onScrollTo('wizard-section')}
-                className="group interactive-btn inline-flex items-center justify-center gap-2 rounded-md bg-sky-500 hover:bg-sky-400 px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-950 shadow-sm whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300"
+                className="group interactive-btn inline-flex items-center justify-center gap-2 rounded-md bg-sky-500 hover:bg-sky-400 px-5 py-3 text-sm font-semibold text-slate-950 shadow-sm whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300"
               >
                 <Compass className="w-4 h-4 transition-transform duration-200 group-hover:rotate-45" aria-hidden="true" />
                 <span>Find Your Circle</span>
                 <ArrowRight className="w-3.5 h-3.5 arrow-glide" aria-hidden="true" />
               </button>
 
-              <a
-                href={WHATSAPP_OFFICIAL_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group interactive-btn inline-flex items-center justify-center gap-2 rounded-md bg-slate-800 hover:bg-slate-700 border border-slate-700 px-4 py-2.5 text-xs sm:text-sm font-medium text-slate-100 whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
-              >
-                <MessageSquare className="w-4 h-4 text-emerald-400 transition-transform duration-200 group-hover:scale-110" aria-hidden="true" />
-                <span>Join Official WhatsApp</span>
-                <ArrowRight className="w-3.5 h-3.5 arrow-glide text-slate-400 group-hover:text-white" aria-hidden="true" />
-              </a>
-
               <button
                 type="button"
                 onClick={() => onScrollTo('booth-section')}
-                className="group interactive-btn inline-flex items-center justify-center gap-2 rounded-md bg-transparent hover:bg-slate-800/60 border border-slate-800 px-3.5 py-2.5 text-xs sm:text-sm font-medium text-slate-300 hover:text-white whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+                className="group interactive-btn inline-flex items-center justify-center gap-2 rounded-md px-3 py-2.5 text-xs sm:text-sm font-medium text-slate-400 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
               >
                 <Mic className="w-4 h-4 text-sky-400 transition-transform duration-200 group-hover:scale-110" aria-hidden="true" />
-                <span>Try 30s Speech Booth</span>
+                <span>Try the 30-second booth</span>
                 <ArrowRight className="w-3.5 h-3.5 arrow-glide text-slate-500 group-hover:text-sky-400" aria-hidden="true" />
               </button>
             </div>
 
-            {/* Social Proof */}
-            <div className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-lg bg-slate-900/60 border border-slate-800/80 px-4 py-3 text-xs sm:text-sm text-slate-400">
-              <span className="font-semibold text-slate-200 tabular-nums">5,000+ Members Active Online</span>
-              <span aria-hidden="true" className="text-slate-600">·</span>
-              <span className="font-medium text-slate-300">Active Competitions</span>
-              <span aria-hidden="true" className="text-slate-600">·</span>
-              <span>Connect with genuine, supportive student builders.</span>
-            </div>
           </div>
 
           {/* Right Column: 3D Acoustic Stage + Gyroscopic Telemetry Deck */}
-          <div className="lg:col-span-6 xl:col-span-6 flex flex-col [perspective:1200px]">
+          <div className="hero-stage w-full min-w-0 max-w-full lg:col-span-6 xl:col-span-6 flex flex-col [perspective:1200px]">
             <div
               onMouseMove={handleCardMouseMove}
               onMouseLeave={handleCardMouseLeave}
@@ -136,18 +117,18 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 transform: `rotateX(${deckTilt.rx}deg) rotateY(${deckTilt.ry}deg)`,
                 transition: 'transform 220ms cubic-bezier(0.16, 1, 0.3, 1)',
               }}
-              className="relative rounded-xl bg-slate-900/95 border border-slate-800 p-4 sm:p-5 shadow-2xl shadow-sky-950/30"
+              className="relative w-full min-w-0 max-w-full overflow-hidden rounded-xl bg-slate-900/95 border border-slate-800 p-3 sm:p-5 shadow-2xl shadow-sky-950/30"
             >
               {/* Top Header & Camera Presets */}
-              <div className="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-800/80">
-                <div className="flex items-center gap-2">
+              <div className="flex flex-col items-start gap-2 pb-3 border-b border-slate-800/80 sm:flex-row sm:items-center sm:justify-between">
+                <div className="flex min-w-0 items-center gap-2">
                   <Orbit className="w-4 h-4 text-sky-400 shrink-0" aria-hidden="true" />
                   <span className="text-xs font-semibold tracking-wide text-slate-100">
                     3D Acoustic Diagnostic Stage
                   </span>
                 </div>
 
-                <div className="flex items-center gap-1 rounded-md bg-slate-950/90 border border-slate-800 p-0.5">
+                <div className="flex max-w-full items-center gap-1 self-end rounded-md bg-slate-950/90 border border-slate-800 p-0.5 sm:self-auto">
                   {(['stage', 'gyro', 'wave'] as const).map((mode) => (
                     <button
                       key={mode}

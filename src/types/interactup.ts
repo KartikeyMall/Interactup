@@ -73,7 +73,6 @@ export interface GalleryItem {
   imageAlt?: string;
   summary: string;
   date: string;
-  attendees: string;
   accentColor: 'sky' | 'emerald' | 'slate';
 }
 
@@ -103,7 +102,6 @@ export interface StreakMilestone {
 export interface ModalState {
   offerLetter: boolean;
   volInquiry: boolean;
-  slotBooking: boolean;
   immersionPage: boolean;
   teamLogin: boolean;
   certificatePreview: StreakMilestone | null;
