@@ -1,6 +1,6 @@
 # InteractUp
 
-InteractUp is a responsive web app for exploring a student community focused on public-speaking practice, peer connection, wellness, and collaborative projects. The app combines interactive browser-side tools with an optional Gemini-powered community guide.
+InteractUp is a responsive web app for exploring a student community focused on public-speaking practice, peer connection, wellness, and collaborative projects. The app combines interactive browser-side tools with an optional Gemini-powered community guide. https://interactup-blush.vercel.app
 
 ## What the app includes
 
