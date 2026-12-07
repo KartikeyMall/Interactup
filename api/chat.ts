@@ -1,4 +1,4 @@
-import { handleChatRequest, type ChatResponseBody } from '../src/server/chat';
+import { handleChatRequest, type ChatResponseBody } from '../src/server/chat.js';
 
 interface ChatApiRequest {
   method?: string;
