@@ -61,8 +61,11 @@ export const Navbar: React.FC<NavbarProps> = ({
   const navGroups: NavGroup[] = [
     {
       id: 'explore',
-      label: 'Explore Community',
+      label: 'Find your path',
       items: [
+        { label: 'For students', meta: 'Circles', metaTone: 'sky', action: () => onNavigateSection('wizard-section') },
+        { label: 'For campus & partners', meta: 'Immersion', action: () => onOpenImmersion() },
+        { label: 'For builders', meta: 'Launchpad', metaTone: 'emerald', action: () => onNavigateSection('launchpad-section') },
         { label: 'About Us', meta: '01', action: () => onNavigateSection('hero-section') },
         { label: 'Pillars', meta: '02', action: () => onNavigateSection('pillars-section') },
         { label: 'Core Committee', meta: '03', action: () => onNavigateSection('committee-section') },
@@ -250,7 +253,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             rel="noopener noreferrer"
             className="group hidden md:inline-flex px-3.5 py-2 rounded-md bg-slate-100 hover:bg-white text-slate-950 font-semibold text-xs tracking-tight transition-colors items-center gap-1.5 whitespace-nowrap shrink-0 interactive-btn focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
           >
-            <span>Join Official WhatsApp</span>
+            <span>Join community</span>
             <ArrowRight className="w-3.5 h-3.5 arrow-glide" aria-hidden="true" />
           </a>
 
@@ -319,7 +322,7 @@ export const Navbar: React.FC<NavbarProps> = ({
                   rel="noopener noreferrer"
                   className="group inline-flex items-center gap-1 px-3.5 py-2 rounded-md bg-sky-500 text-slate-950 font-semibold text-xs"
                 >
-                  <span>Official WhatsApp</span>
+                  <span>Join community</span>
                   <ArrowRight className="w-3.5 h-3.5 arrow-glide" aria-hidden="true" />
                 </a>
               </div>
