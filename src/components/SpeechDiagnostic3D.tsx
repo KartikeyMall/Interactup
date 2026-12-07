@@ -2,7 +2,6 @@ import React, { useEffect, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
 import { SpeechDiagnosticState } from '../types/interactup';
-import { soundFX } from '../utils/soundEffects';
 
 interface SpeechDiagnostic3DProps {
   diagnostic: SpeechDiagnosticState;
@@ -140,8 +139,8 @@ export const SpeechDiagnostic3D: React.FC<SpeechDiagnostic3DProps> = ({
     container.appendChild(renderer.domElement);
 
     const scene = new THREE.Scene();
-    scene.background = new THREE.Color(0x060911);
-    scene.fog = new THREE.FogExp2(0x060911, 0.068);
+    scene.background = null;
+    scene.fog = new THREE.FogExp2(0x08121d, 0.068);
 
     const initialW = Math.max(container.clientWidth, 320);
     const initialH = Math.max(container.clientHeight, 240);
@@ -487,10 +486,6 @@ export const SpeechDiagnostic3D: React.FC<SpeechDiagnostic3DProps> = ({
     let dragYaw = 0.25;
     let dragPitch = 0;
 
-    const handlePointerEnter = () => {
-      soundFX.playArrowHover();
-    };
-
     const handlePointerDown = (e: PointerEvent) => {
       isDragging = true;
       dragStartX = e.clientX;
@@ -528,7 +523,6 @@ export const SpeechDiagnostic3D: React.FC<SpeechDiagnostic3DProps> = ({
     };
 
     const domEl = renderer.domElement;
-    domEl.addEventListener('pointerenter', handlePointerEnter);
     domEl.addEventListener('pointerdown', handlePointerDown);
     domEl.addEventListener('pointermove', handlePointerMove);
     domEl.addEventListener('pointerup', handlePointerUp);
@@ -771,7 +765,6 @@ export const SpeechDiagnostic3D: React.FC<SpeechDiagnostic3DProps> = ({
       cancelAnimationFrame(rafId);
       clearTimeout(timeoutId);
       resizeObserver.disconnect();
-      domEl.removeEventListener('pointerenter', handlePointerEnter);
       domEl.removeEventListener('pointerdown', handlePointerDown);
       domEl.removeEventListener('pointermove', handlePointerMove);
       domEl.removeEventListener('pointerup', handlePointerUp);
@@ -789,7 +782,7 @@ export const SpeechDiagnostic3D: React.FC<SpeechDiagnostic3DProps> = ({
 
   if (webglFallback) {
     return (
-      <div className="relative flex h-full w-full items-center justify-center overflow-hidden bg-[#060911] p-6">
+      <div className="relative flex h-full w-full items-center justify-center overflow-hidden bg-transparent p-6">
         <div className="flex items-end gap-1.5 h-24">
           {diagnostic.waveform.map((val, idx) => (
             <span
@@ -806,7 +799,7 @@ export const SpeechDiagnostic3D: React.FC<SpeechDiagnostic3DProps> = ({
   return (
     <div
       ref={mountRef}
-      className="relative h-full w-full cursor-grab active:cursor-grabbing select-none overflow-hidden bg-[#060911]"
+      className="relative h-full w-full cursor-grab active:cursor-grabbing select-none overflow-hidden bg-transparent"
       aria-label="Interactive 3D Acoustic Stage, Radial Harmonic EQ, and Particle Wave Field"
     />
   );

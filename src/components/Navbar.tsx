@@ -3,7 +3,6 @@ import { ChevronDown, Menu, X, User, ShieldCheck, Volume2, VolumeX, ArrowRight }
 import { AnimatePresence, motion } from 'motion/react';
 import { GovernanceTabId } from '../types/interactup';
 import { WHATSAPP_OFFICIAL_URL } from '../data/initialData';
-import { soundFX } from '../utils/soundEffects';
 
 interface NavbarProps {
   onNavigateSection: (sectionId: string, govTab?: GovernanceTabId) => void;
@@ -118,7 +117,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   return (
     <header
       ref={navRef}
-      className="fixed top-0 left-0 right-0 z-50 bg-[#090d16]/90 backdrop-blur-md border-b border-slate-800/80"
+      className="site-header-atmosphere fixed top-0 left-0 right-0 z-50 bg-[#090d16]/90 backdrop-blur-md border-b border-slate-800/80"
     >
       <div className="site-header-content h-16 w-full min-w-0 max-w-screen mx-auto px-4 sm:px-8 flex items-center justify-between gap-4 lg:gap-8">
         {/* Zone 1: Brand Wordmark */}
@@ -153,10 +152,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               <div
                 key={group.id}
                 className="relative"
-                onMouseEnter={() => {
-                  if (!isOpen) soundFX.playArrowHover();
-                  setOpenDropdown(group.id);
-                }}
+                onMouseEnter={() => setOpenDropdown(group.id)}
                 onMouseLeave={() => setOpenDropdown(null)}
               >
                 <button

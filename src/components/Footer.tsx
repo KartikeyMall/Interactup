@@ -15,7 +15,7 @@ export const Footer: React.FC<FooterProps> = ({
   onOpenPolicy,
 }) => {
   return (
-    <footer className="w-full bg-[#070a12] border-t border-slate-800/80 mt-auto">
+    <footer className="ambient-section ambient-section--teal w-full bg-[#070a12] border-t border-slate-800/80 mt-auto">
       <div className="w-full max-w-[1440px] mx-auto px-4 sm:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mb-10">
           <div className="lg:col-span-2 flex flex-col gap-3">

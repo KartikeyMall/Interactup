@@ -95,34 +95,8 @@ export default function App() {
     });
   }, []);
 
-  // Global delegated hover & click sound effects across all buttons, links, arrows, and cards
+  // Keep a single, quiet click cue for deliberate interactions; hover sounds are omitted.
   useEffect(() => {
-    let lastTarget: EventTarget | null = null;
-
-    const handleMouseOver = (e: MouseEvent) => {
-      const target = (e.target as HTMLElement | null)?.closest(
-        'button, a, [role="tab"], label'
-      ) as HTMLElement | null;
-      if (!target || target === lastTarget) return;
-      lastTarget = target;
-
-      const hasArrow =
-        target.querySelector('.arrow-glide, .arrow-glide-diag, svg') !== null ||
-        target.classList.contains('group');
-      if (hasArrow) {
-        soundFX.playArrowHover();
-      } else {
-        soundFX.playHover();
-      }
-    };
-
-    const handleMouseOut = (e: MouseEvent) => {
-      const related = e.relatedTarget as HTMLElement | null;
-      if (!related || !related.closest('button, a, [role="tab"], label')) {
-        lastTarget = null;
-      }
-    };
-
     const handleClick = (e: MouseEvent) => {
       const target = (e.target as HTMLElement | null)?.closest(
         'button, a, [role="tab"], input[type="radio"]'
@@ -132,12 +106,8 @@ export default function App() {
       }
     };
 
-    document.addEventListener('mouseover', handleMouseOver, { passive: true });
-    document.addEventListener('mouseout', handleMouseOut, { passive: true });
     document.addEventListener('click', handleClick, { passive: true });
     return () => {
-      document.removeEventListener('mouseover', handleMouseOver);
-      document.removeEventListener('mouseout', handleMouseOut);
       document.removeEventListener('click', handleClick);
     };
   }, []);
@@ -596,7 +566,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen w-full min-w-0 max-w-screen flex flex-col bg-[#070a12] text-slate-200">
+    <div className="site-atmosphere min-h-screen w-full min-w-0 max-w-screen flex flex-col text-slate-200">
       <Navbar
         onNavigateSection={handleNavigateSection}
         onOpenTeamLogin={() => setModals((m) => ({ ...m, teamLogin: true }))}

@@ -32,7 +32,7 @@ export const GalleryAndAnnouncements: React.FC<GalleryAndAnnouncementsProps> = (
   };
 
   return (
-    <section className="w-full bg-[#070a12] py-12 lg:py-14 border-b border-slate-800/80">
+    <section className="ambient-section ambient-section--blue w-full bg-[#070a12] py-12 lg:py-14 border-b border-slate-800/80">
       <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 flex flex-col gap-10">
         {/* Live Archive / Gallery */}
         <div id="gallery-section" className="flex flex-col gap-5">

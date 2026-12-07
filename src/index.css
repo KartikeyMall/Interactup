@@ -12,6 +12,9 @@
     scroll-behavior: smooth;
     font-family: var(--font-sans);
     background-color: #070a12;
+    background-image:
+      radial-gradient(ellipse at 12% 0%, rgba(14, 116, 144, 0.1), transparent 35%),
+      linear-gradient(160deg, #080d17 0%, #070a12 58%, #090d16 100%);
     color: #e2e8f0;
     width: 100%;
     min-width: 0;
@@ -48,6 +51,152 @@
       border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
       box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
       background-color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .site-atmosphere {
+    background-image:
+      radial-gradient(ellipse at 8% 12%, rgba(14, 116, 144, 0.1), transparent 34%),
+      radial-gradient(ellipse at 92% 38%, rgba(30, 64, 110, 0.1), transparent 38%),
+      linear-gradient(160deg, #080d17 0%, #070a12 58%, #090d16 100%);
+  }
+
+  .hero-atmosphere {
+    isolation: isolate;
+    background-image:
+      radial-gradient(ellipse at 77% 42%, rgba(14, 116, 144, 0.17), transparent 34%),
+      radial-gradient(ellipse at 12% 96%, rgba(15, 118, 110, 0.1), transparent 31%),
+      linear-gradient(112deg, #080d17 0%, #0a111d 52%, #080c15 100%);
+  }
+
+  .hero-atmosphere::before {
+    position: absolute;
+    top: -38%;
+    right: -9%;
+    width: min(68vw, 56rem);
+    aspect-ratio: 1;
+    border: 1px solid rgba(56, 189, 248, 0.11);
+    border-radius: 50%;
+    box-shadow:
+      0 0 0 2.2rem rgba(56, 189, 248, 0.025),
+      0 0 0 5.2rem rgba(45, 212, 191, 0.025);
+    content: "";
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .hero-atmosphere::after {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, rgba(125, 211, 252, 0.22) 1px, transparent 1.4px);
+    background-size: 26px 26px;
+    content: "";
+    mask-image: radial-gradient(ellipse at 78% 44%, #000 0%, transparent 52%);
+    opacity: 0.32;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .ambient-section {
+    position: relative;
+    isolation: isolate;
+    background-image:
+      radial-gradient(ellipse at var(--section-pattern-position, 86% 12%), var(--section-glow), transparent 40%),
+      radial-gradient(ellipse at 12% 96%, var(--section-glow-secondary), transparent 36%),
+      linear-gradient(145deg, rgba(10, 17, 29, 0.32), transparent 62%);
+  }
+
+  .ambient-section::before {
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(circle, var(--section-grid) 0.9px, transparent 1.4px);
+    background-size: 28px 28px;
+    content: "";
+    mask-image: radial-gradient(ellipse at var(--section-pattern-position, 86% 12%), #000 0%, transparent 67%);
+    opacity: 0.52;
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  .ambient-section::after {
+    position: absolute;
+    top: var(--section-ring-top, -12rem);
+    right: var(--section-ring-right, 0);
+    bottom: var(--section-ring-bottom, auto);
+    left: var(--section-ring-left, auto);
+    width: clamp(10rem, 43vw, 34rem);
+    aspect-ratio: 1;
+    border: 1px solid var(--section-ring);
+    border-radius: 50%;
+    box-shadow:
+      0 0 0 1.8rem var(--section-ring-soft),
+      0 0 0 4.8rem var(--section-ring-faint);
+    content: "";
+    opacity: 0.72;
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  .ambient-section--blue {
+    --section-glow: rgba(37, 99, 235, 0.13);
+    --section-glow-secondary: rgba(14, 165, 233, 0.065);
+    --section-grid: rgba(125, 211, 252, 0.19);
+    --section-ring: rgba(96, 165, 250, 0.13);
+    --section-ring-soft: rgba(96, 165, 250, 0.035);
+    --section-ring-faint: rgba(96, 165, 250, 0.02);
+    --section-pattern-position: 88% 18%;
+  }
+
+  .ambient-section--teal {
+    --section-glow: rgba(20, 184, 166, 0.12);
+    --section-glow-secondary: rgba(16, 185, 129, 0.065);
+    --section-grid: rgba(94, 234, 212, 0.16);
+    --section-ring: rgba(45, 212, 191, 0.13);
+    --section-ring-soft: rgba(45, 212, 191, 0.035);
+    --section-ring-faint: rgba(45, 212, 191, 0.02);
+    --section-pattern-position: 15% 82%;
+    --section-ring-top: auto;
+    --section-ring-right: auto;
+    --section-ring-bottom: -14rem;
+    --section-ring-left: 0;
+  }
+
+  .ambient-section--violet {
+    --section-glow: rgba(124, 58, 237, 0.115);
+    --section-glow-secondary: rgba(99, 102, 241, 0.065);
+    --section-grid: rgba(196, 181, 253, 0.15);
+    --section-ring: rgba(167, 139, 250, 0.12);
+    --section-ring-soft: rgba(167, 139, 250, 0.032);
+    --section-ring-faint: rgba(167, 139, 250, 0.018);
+    --section-pattern-position: 83% 32%;
+    --section-ring-top: auto;
+    --section-ring-right: 0;
+    --section-ring-bottom: -14rem;
+  }
+
+  .site-header-atmosphere {
+    background-image:
+      linear-gradient(110deg, rgba(9, 15, 27, 0.98), rgba(7, 11, 20, 0.94)),
+      radial-gradient(ellipse at 78% 0%, rgba(14, 116, 144, 0.14), transparent 42%);
+  }
+
+  .hero-stage {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .hero-stage::before {
+    position: absolute;
+    inset: 5% -5%;
+    z-index: -1;
+    background: radial-gradient(ellipse at 52% 43%, rgba(14, 116, 144, 0.16), transparent 62%);
+    content: "";
+    pointer-events: none;
+  }
+
+  .stage-viewport {
+    background:
+      radial-gradient(ellipse at 50% 58%, rgba(8, 70, 95, 0.22), transparent 58%),
+      linear-gradient(180deg, rgba(8, 15, 26, 0.22), transparent 72%);
   }
 
   .interactive-card:hover {
