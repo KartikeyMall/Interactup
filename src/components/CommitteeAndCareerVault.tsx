@@ -108,7 +108,7 @@ export const CommitteeAndCareerVault: React.FC<CommitteeAndCareerVaultProps> = (
   return (
     <section
       id="committee-section"
-      className="w-full bg-[#070a12] py-12 lg:py-14 border-b border-slate-800/80"
+      className="ambient-section ambient-section--violet w-full bg-[#070a12] py-12 lg:py-14 border-b border-slate-800/80"
     >
       <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 flex flex-col gap-6">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2">

@@ -223,7 +223,7 @@ export const UpskillToolsSection: React.FC<UpskillToolsSectionProps> = ({
   return (
     <section
       id="upskill-studio"
-      className="w-full bg-[#090d16] py-12 lg:py-14 border-b border-slate-800/80"
+      className="ambient-section ambient-section--teal w-full bg-[#090d16] py-12 lg:py-14 border-b border-slate-800/80"
     >
       {/* Hidden anchor targets so legacy section links still resolve cleanly */}
       <span id="booth-section" className="sr-only" />

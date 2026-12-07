@@ -3,7 +3,7 @@
 class SoundEngine {
   private ctx: AudioContext | null = null;
   private enabled = true;
-  private lastHoverAt = 0;
+  private lastEffectAt = 0;
   private unlocked = false;
 
   constructor() {
@@ -81,40 +81,36 @@ class SoundEngine {
     osc.stop(now + durationSec + 0.01);
   }
 
-  public playHover(): void {
-    const nowMs = performance.now();
-    if (nowMs - this.lastHoverAt < 70) return;
-    this.lastHoverAt = nowMs;
-    this.playTone(620, 780, 0.045, 'sine', 0.025);
-  }
-
-  public playArrowHover(): void {
-    const nowMs = performance.now();
-    if (nowMs - this.lastHoverAt < 65) return;
-    this.lastHoverAt = nowMs;
-    // Crisp two-step air-whoosh harmonic tick for arrow links/buttons
-    this.playTone(540, 880, 0.06, 'triangle', 0.03);
-    this.playTone(980, 1240, 0.045, 'sine', 0.02, 0.02);
+  private canPlayEffect(cooldownMs = 90): boolean {
+    if (!this.enabled) return false;
+    const now = performance.now();
+    if (now - this.lastEffectAt < cooldownMs) return false;
+    this.lastEffectAt = now;
+    return true;
   }
 
   public playClick(): void {
-    this.playTone(460, 260, 0.065, 'triangle', 0.05);
+    if (!this.canPlayEffect()) return;
+    this.playTone(460, 340, 0.065, 'sine', 0.016);
   }
 
   public playStart(): void {
-    this.playTone(440, 587.33, 0.09, 'sine', 0.055, 0);
-    this.playTone(587.33, 880, 0.14, 'sine', 0.055, 0.07);
+    if (!this.canPlayEffect()) return;
+    this.playTone(440, 587.33, 0.09, 'sine', 0.026, 0);
+    this.playTone(587.33, 880, 0.14, 'sine', 0.026, 0.07);
   }
 
   public playSuccess(): void {
-    this.playTone(523.25, 523.25, 0.1, 'sine', 0.05, 0);
-    this.playTone(659.25, 659.25, 0.1, 'sine', 0.05, 0.07);
-    this.playTone(783.99, 783.99, 0.16, 'sine', 0.055, 0.14);
+    if (!this.canPlayEffect()) return;
+    this.playTone(523.25, 523.25, 0.1, 'sine', 0.024, 0);
+    this.playTone(659.25, 659.25, 0.1, 'sine', 0.024, 0.07);
+    this.playTone(783.99, 783.99, 0.16, 'sine', 0.026, 0.14);
   }
 
   public playWarning(): void {
-    this.playTone(320, 220, 0.12, 'triangle', 0.05, 0);
-    this.playTone(240, 180, 0.14, 'triangle', 0.045, 0.1);
+    if (!this.canPlayEffect()) return;
+    this.playTone(320, 220, 0.12, 'sine', 0.022, 0);
+    this.playTone(240, 180, 0.14, 'sine', 0.02, 0.1);
   }
 }
 

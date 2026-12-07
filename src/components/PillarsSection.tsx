@@ -3,7 +3,7 @@ import { Users, Mic, Heart } from 'lucide-react';
 
 export const PillarsSection: React.FC = () => {
   return (
-    <section id="pillars-section" className="w-full bg-[#070a12] py-12 lg:py-14 border-b border-slate-800/80">
+    <section id="pillars-section" className="ambient-section ambient-section--blue w-full bg-[#070a12] py-12 lg:py-14 border-b border-slate-800/80">
       <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 flex flex-col gap-6">
         <div className="flex flex-col gap-1 max-w-2xl">
           <div className="flex items-center gap-2 text-xs font-semibold tracking-wider">

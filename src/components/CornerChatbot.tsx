@@ -281,7 +281,6 @@ export const CornerChatbot: React.FC = () => {
       <button
         type="button"
         onClick={handleToggle}
-        onMouseEnter={() => soundFX.playArrowHover()}
         aria-expanded={isOpen}
         aria-label={isOpen ? 'Close InteractUp chat assistant' : 'Open InteractUp chat assistant'}
         className="group interactive-btn inline-flex items-center gap-2.5 rounded-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-xs px-4 py-3 shadow-xl shadow-sky-950/50 border border-sky-300/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300"

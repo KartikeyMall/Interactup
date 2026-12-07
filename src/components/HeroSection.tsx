@@ -59,12 +59,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   return (
     <section
       id="hero-section"
-      className="relative w-full overflow-hidden bg-[#090d16] border-b border-slate-800/80 py-14 lg:py-20"
+      className="hero-atmosphere relative w-full overflow-hidden border-b border-slate-800/80 py-14 lg:py-20"
     >
-      {/* Subtle atmospheric depth */}
-      <div className="pointer-events-none absolute -top-40 -left-20 h-96 w-96 rounded-full bg-sky-950/20 blur-3xl" />
-      <div className="pointer-events-none absolute top-1/2 -right-32 h-[480px] w-[480px] rounded-full bg-slate-900/40 blur-3xl" />
-
       <div className="relative z-10 mx-auto w-full min-w-0 max-w-screen px-4 sm:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
           {/* Left Column: Copy & Actions */}
@@ -117,10 +113,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 transform: `rotateX(${deckTilt.rx}deg) rotateY(${deckTilt.ry}deg)`,
                 transition: 'transform 220ms cubic-bezier(0.16, 1, 0.3, 1)',
               }}
-              className="relative w-full min-w-0 max-w-full overflow-hidden rounded-xl bg-slate-900/95 border border-slate-800 p-3 sm:p-5 shadow-2xl shadow-sky-950/30"
+              className="relative z-10 w-full min-w-0 max-w-full p-1 sm:p-2"
             >
               {/* Top Header & Camera Presets */}
-              <div className="flex flex-col items-start gap-2 pb-3 border-b border-slate-800/80 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex flex-col items-start gap-2 pb-3 border-b border-slate-700/40 sm:flex-row sm:items-center sm:justify-between">
                 <div className="flex min-w-0 items-center gap-2">
                   <Orbit className="w-4 h-4 text-sky-400 shrink-0" aria-hidden="true" />
                   <span className="text-xs font-semibold tracking-wide text-slate-100">
@@ -150,7 +146,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </div>
 
               {/* Impromptu Topic Console */}
-              <div className="mt-3 rounded-lg bg-slate-950/85 border border-slate-800/80 px-3 py-2 flex items-center justify-between gap-2">
+              <div className="mt-3 rounded-lg bg-slate-950/35 px-3 py-2 flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2 min-w-0">
                   <Zap className="w-3.5 h-3.5 text-sky-400 shrink-0" aria-hidden="true" />
                   <span className="text-xs text-slate-300 truncate">
@@ -174,7 +170,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </div>
 
               {/* Central Unobstructed 3D WebGL Acoustic Instrument Viewport */}
-              <div className="relative my-3 h-[250px] sm:h-[280px] w-full overflow-hidden rounded-lg border border-slate-800/90 bg-[#060911]">
+              <div className="stage-viewport relative my-3 h-[250px] sm:h-[280px] w-full overflow-hidden rounded-lg">
                 <SpeechDiagnostic3D diagnostic={diagnostic} viewMode={viewMode} />
 
                 {/* Corner telemetry labels (opaque rgba surfaces, no backdrop-blur over WebGL) */}
@@ -196,7 +192,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
               {/* Semantic HUD Telemetry Deck */}
               <div className="grid grid-cols-3 gap-2.5">
-                <div className="rounded-lg bg-slate-950/90 border border-slate-800/80 px-3 py-2 flex flex-col justify-between">
+                <div className="rounded-lg bg-slate-950/40 border border-slate-800/50 px-3 py-2 flex flex-col justify-between">
                   <span className="text-[10px] uppercase tracking-wider text-slate-400 font-medium">
                     Pace
                   </span>
@@ -208,7 +204,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                   </div>
                 </div>
 
-                <div className="rounded-lg bg-slate-950/90 border border-slate-800/80 px-3 py-2 flex flex-col justify-between">
+                <div className="rounded-lg bg-slate-950/40 border border-slate-800/50 px-3 py-2 flex flex-col justify-between">
                   <span className="text-[10px] uppercase tracking-wider text-slate-400 font-medium">
                     Fluency
                   </span>
@@ -220,7 +216,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                   </div>
                 </div>
 
-                <div className="rounded-lg bg-slate-950/90 border border-slate-800/80 px-3 py-2 flex flex-col justify-between">
+                <div className="rounded-lg bg-slate-950/40 border border-slate-800/50 px-3 py-2 flex flex-col justify-between">
                   <span className="text-[10px] uppercase tracking-wider text-slate-400 font-medium">
                     Filler
                   </span>
@@ -234,7 +230,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               </div>
 
               {/* Interactive Footer Bar */}
-              <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-800/80">
+              <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-700/40">
                 {diagnostic.isRecording ? (
                   <button
                     type="button"

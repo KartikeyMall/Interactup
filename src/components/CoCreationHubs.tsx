@@ -8,7 +8,7 @@ export const CoCreationHubs: React.FC = () => {
   const [showNutrientsDetails, setShowNutrientsDetails] = useState(false);
 
   return (
-    <section className="w-full bg-[#090d16] py-12 lg:py-14 border-b border-slate-800/80">
+    <section className="ambient-section ambient-section--teal w-full bg-[#090d16] py-12 lg:py-14 border-b border-slate-800/80">
       <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 grid grid-cols-1 lg:grid-cols-2 gap-5">
         {/* Builders Launchpad */}
         <div

@@ -252,7 +252,7 @@ export const GovernancePortal: React.FC<GovernancePortalProps> = ({
   return (
     <>
       {/* Compact Landing Strip */}
-      <section id="governance-section" className="w-full bg-[#090d16] py-12 lg:py-14">
+      <section id="governance-section" className="ambient-section ambient-section--violet w-full bg-[#090d16] py-12 lg:py-14">
         <div className="mx-auto w-full max-w-[1440px] px-4 sm:px-8 flex flex-col gap-6">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
             <div className="flex flex-col gap-0.5">
