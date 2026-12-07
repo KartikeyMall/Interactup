@@ -7,10 +7,14 @@ import {
   ArrowRight,
   RotateCw,
   Orbit,
+  Users,
+  Building2,
+  Rocket,
 } from 'lucide-react';
 import { SpeechDiagnosticState } from '../types/interactup';
 import { SpeechDiagnostic3D } from './SpeechDiagnostic3D';
 import { soundFX } from '../utils/soundEffects';
+import { WHATSAPP_OFFICIAL_URL } from '../data/initialData';
 
 interface HeroSectionProps {
   diagnostic: SpeechDiagnosticState;
@@ -18,6 +22,7 @@ interface HeroSectionProps {
   onStartBooth: () => void;
   onFinishBoothEarly: () => void;
   onCycleTopic: () => void;
+  onOpenImmersion: () => void;
 }
 
 type StageViewMode = 'stage' | 'gyro' | 'wave';
@@ -28,6 +33,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   onStartBooth,
   onFinishBoothEarly,
   onCycleTopic,
+  onOpenImmersion,
 }) => {
   const [viewMode, setViewMode] = useState<StageViewMode>('stage');
   const [deckTilt, setDeckTilt] = useState({ rx: 0, ry: 0 });
@@ -79,28 +85,75 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               Practice speaking, find supportive peers, and build ideas together in a welcoming student community.
             </p>
 
-            {/* Primary action first; keep the speaking tool as a quieter alternative. */}
-            <div className="flex flex-col items-start gap-2 pt-2 sm:flex-row sm:items-center sm:gap-3">
+            {/* Keep the existing circle-match action primary and surface community joining alongside it. */}
+            <div className="flex flex-col flex-wrap items-start gap-2 pt-2 sm:flex-row sm:items-center sm:gap-3">
               <button
                 type="button"
                 onClick={() => onScrollTo('wizard-section')}
                 className="group interactive-btn inline-flex items-center justify-center gap-2 rounded-md bg-sky-500 hover:bg-sky-400 px-5 py-3 text-sm font-semibold text-slate-950 shadow-sm whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300"
               >
                 <Compass className="w-4 h-4 transition-transform duration-200 group-hover:rotate-45" aria-hidden="true" />
-                <span>Find Your Circle</span>
+                <span>Find your circle</span>
                 <ArrowRight className="w-3.5 h-3.5 arrow-glide" aria-hidden="true" />
               </button>
+
+              <a
+                href={WHATSAPP_OFFICIAL_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group interactive-btn inline-flex shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-md px-3 py-2.5 text-xs sm:text-sm font-medium text-slate-400 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+              >
+                <Users className="w-4 h-4 text-sky-400 transition-transform duration-200 group-hover:scale-110" aria-hidden="true" />
+                <span>Join community</span>
+                <ArrowRight className="w-3.5 h-3.5 arrow-glide text-slate-500 group-hover:text-sky-400" aria-hidden="true" />
+              </a>
 
               <button
                 type="button"
                 onClick={() => onScrollTo('booth-section')}
-                className="group interactive-btn inline-flex items-center justify-center gap-2 rounded-md px-3 py-2.5 text-xs sm:text-sm font-medium text-slate-400 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+                className="group interactive-btn inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md px-3 py-2.5 text-xs sm:text-sm font-medium text-slate-400 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
               >
                 <Mic className="w-4 h-4 text-sky-400 transition-transform duration-200 group-hover:scale-110" aria-hidden="true" />
                 <span>Try the 30-second booth</span>
                 <ArrowRight className="w-3.5 h-3.5 arrow-glide text-slate-500 group-hover:text-sky-400" aria-hidden="true" />
               </button>
             </div>
+
+            <nav aria-label="Choose a path" className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-3">
+              <button
+                type="button"
+                onClick={() => onScrollTo('wizard-section')}
+                className="group rounded-lg border border-slate-700/70 bg-slate-950/35 p-3 text-left transition-colors hover:border-sky-500/50 hover:bg-slate-900/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+              >
+                <span className="flex items-center gap-2 text-xs font-semibold text-slate-100">
+                  <Users className="h-3.5 w-3.5 text-sky-400" aria-hidden="true" />
+                  Students
+                </span>
+                <span className="mt-1 block text-[11px] leading-relaxed text-slate-400">Find a peer circle or practice speaking.</span>
+              </button>
+              <button
+                type="button"
+                onClick={onOpenImmersion}
+                className="group rounded-lg border border-slate-700/70 bg-slate-950/35 p-3 text-left transition-colors hover:border-teal-500/50 hover:bg-slate-900/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+              >
+                <span className="flex items-center gap-2 text-xs font-semibold text-slate-100">
+                  <Building2 className="h-3.5 w-3.5 text-teal-300" aria-hidden="true" />
+                  Campus &amp; partners
+                </span>
+                <span className="mt-1 block text-[11px] leading-relaxed text-slate-400">Explore the University Immersion Program.</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => onScrollTo('launchpad-section')}
+                className="group rounded-lg border border-slate-700/70 bg-slate-950/35 p-3 text-left transition-colors hover:border-violet-500/50 hover:bg-slate-900/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
+              >
+                <span className="flex items-center gap-2 text-xs font-semibold text-slate-100">
+                  <Rocket className="h-3.5 w-3.5 text-violet-300" aria-hidden="true" />
+                  Builders
+                </span>
+                <span className="mt-1 block text-[11px] leading-relaxed text-slate-400">Explore Startup Launchpad and pitch submissions.</span>
+              </button>
+            </nav>
 
           </div>
 

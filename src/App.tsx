@@ -584,6 +584,7 @@ export default function App() {
           onStartBooth={handleStartBooth}
           onFinishBoothEarly={handleFinishBoothEarly}
           onCycleTopic={handleCycleTopic}
+          onOpenImmersion={() => setModals((m) => ({ ...m, immersionPage: true }))}
         />
 
         <PillarsSection />
